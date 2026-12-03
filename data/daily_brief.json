@@ -1,7 +1,1550 @@
 {
   "schema_version": 2,
-  "latest_date": "2026-12-03",
+  "latest_date": "2026-12-04",
   "daily": {
+    "2026-12-04": {
+      "generated": "2026-12-03T22:07:24Z",
+      "based_on_news_generated": "2026-12-03T22:02:28Z",
+      "model": "claude-sonnet-4-6",
+      "usage": {
+        "input_tokens": 23140,
+        "output_tokens": 14768,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 7056
+      },
+      "session_label": "昨夜 NY 盤後 + 今日亞股盤前",
+      "global_themes": [
+        "NVIDIA CEO 黃仁勳赴國會參議院聽證，就晶片走私至中國問題接受嚴厲質詢，股價承壓但其他晶片股趁勢上揚",
+        "NSA與科技巨頭發出量子計算破解加密警告，比特幣單日崩跌逾13%，整體加密市場蒸發近1.5兆美元",
+        "高盛升評記憶體板塊：升MU至Buy、維持SNDK Buy並調降目標、降STX至Neutral；AI儲存與HBM需求確認至2028年仍緊俏"
+      ],
+      "cross_holdings_signals": [
+        {
+          "theme": "NVIDIA 國會聽證風波 → 其他晶片股轉強",
+          "tickers": [
+            "NVDA",
+            "AMD",
+            "MU",
+            "SNDK",
+            "TSM",
+            "AVGO",
+            "COHR",
+            "LITE",
+            "AAOI"
+          ],
+          "severity": "high",
+          "direction": "0",
+          "note": "NVDA因晶片走私醜聞承壓下跌，市場資金輪動至AMD(+6-8%)、MU(+5-7%)、SNDK(+11-17%)等，AI光通訊族群COHR/LITE/AAOI也跟漲5-6%；整體板塊分化明顯。"
+        },
+        {
+          "theme": "AI光通訊板塊 — STMicro收購光子新創帶動族群",
+          "tickers": [
+            "COHR",
+            "LITE",
+            "AAOI",
+            "MRVL"
+          ],
+          "severity": "medium",
+          "direction": "+",
+          "note": "STMicroelectronics宣布收購光子新創，疊加Marvell與Lumentum合併案持續發酵，帶動AI光學元件族群集體走強。"
+        },
+        {
+          "theme": "量子加密警告 — 加密貨幣全線重挫",
+          "tickers": [
+            "BTC-USD",
+            "ETH",
+            "COIN",
+            "MSTR"
+          ],
+          "severity": "high",
+          "direction": "-",
+          "note": "NSA與Anthropic等機構發出AI量子計算威脅加密警告，BTC跌破52,000美元創兩年新低，全市場觸發逾24億美元清算，COIN與MSTR股價同步大跌。"
+        },
+        {
+          "theme": "高盛記憶體板塊重新評級",
+          "tickers": [
+            "MU",
+            "SNDK",
+            "STX",
+            "WDC",
+            "000660.KS"
+          ],
+          "severity": "high",
+          "direction": "+",
+          "note": "高盛升MU至Buy（稱75%的2027年HBM產能已售罄）、維持SNDK Buy但降目標至180美元；降STX至Neutral（目標700美元）；IDC預測記憶體供應短缺延伸至2027年，整體板塊情緒偏多。"
+        },
+        {
+          "theme": "Tesla-SpaceX 合併傳聞",
+          "tickers": [
+            "TSLA",
+            "NVDA"
+          ],
+          "severity": "medium",
+          "direction": "+",
+          "note": "報導稱Tesla與SpaceX有望在聖誕節前完成合併協議，Tesla股東年會上董事長確認「尚未達成協議」，消息帶動股價接近425美元關鍵阻力位，部分分析師因不確定性下調評級。"
+        },
+        {
+          "theme": "Broadcom Q4財報前夕 — AI晶片業務高預期",
+          "tickers": [
+            "AVGO",
+            "GOOGL",
+            "NVDA"
+          ],
+          "severity": "medium",
+          "direction": "+",
+          "note": "12月9日AVGO財報前，多家機構看好AI晶片收入超預期（Q3已年增221%），Seeking Alpha更升評並稱Google TPU削減雜音被過度放大；Barron's稱AVGO為「不帶麻煩的NVDA替代選擇」。"
+        }
+      ],
+      "by_symbol": {
+        "NVDA": {
+          "headlines": [
+            {
+              "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC1JSjREdzNZYWJnRUczTVZUbVBxeGRnYXVLOVpLMFhBcTdDemt4MzY5Q3FlNDNMcmFtbjF3NXRLenBTMTlMcEZaY0lUQi1vcTRpSFpBTlNYWWphZFJkNGx2bFk2Z3ZTNElVOTNpVmRlQVA2cUp0WDFabGhTTHBFRWs2cGhhSThxal92ZGFaSnhvZjNLdXlSNE9QZUk5cGZacFVpNkJnN0ZrQQ?oc=5",
+              "publisher": "The Motley Fool",
+              "ts": "2026-12-03T21:26:16Z",
+              "summary": "SpaceX與NVDA合作開發超級電腦，分析師認為對長期投資人具重大意義",
+              "sentiment": "+"
+            },
+            {
+              "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+              "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
+              "publisher": "Yahoo Finance",
+              "ts": "2026-12-03T20:53:44Z",
+              "summary": "黃仁勳國會聽證最引人注目之處：承認晶片可能遭走私至中國，防禦說詞被議員質疑",
+              "sentiment": "-"
+            },
+            {
+              "title": "Huang Hearing Wraps With Senators Warning More to Come - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTEdaZ3pIaERIVklGZUJ3X3RNa21HOFMyN01WWWMyN2lxOEN4Z2F4NEtYelRMVmJGV0x0VmVvS0xyYTJUWkRNbTc3eHBzRk9OeW53YTJkS1d4a3VGNEVUYUdETXFPeU01R2huYVN1d1VZc2QwcXAxLXBrWlM2VE5vWUlackZ2Nlo1ZXZKNGtIRXRMMTB1dGxYaS0tWmZLWmlyUk15VDRUdTBqck1lNndKeGlR?oc=5",
+              "publisher": "Bloomberg.com",
+              "ts": "2026-12-03T20:29:05Z",
+              "summary": "參議員聽證結束後警告後續將有更多調查，黃仁勳遭到嚴厲追問",
+              "sentiment": "-"
+            },
+            {
+              "title": "Jensen Huang offers new details on his contacts with the Trump administration during a blistering day of hearings",
+              "url": "https://finance.yahoo.com/economy/policy/article/jensen-huang-offers-new-details-on-his-contacts-with-the-trump-administration-during-a-blistering-day-of-hearings-183218448.html",
+              "publisher": "Yahoo Finance",
+              "ts": "2026-12-03T18:32:18Z",
+              "summary": "黃仁勳首度披露與川普政府的接觸細節，聽證會氣氛火爆",
+              "sentiment": "-"
+            },
+            {
+              "title": "SueWallSt Reminds NVIDIA CORPORATION Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 8, 2027 - NVDA - Morningstar",
+              "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaFcyX3ZEbDJwZXdOY1loSUxxM1ZFNUdiVFhMaHVqem5icmt3dkVVZlNVVklSamJtXzdxemRXSnk4UFotRWNIUlBvSlF1QlNfZ3FoaksyOTlvOFNXYXdQX2hXOEd1dTM5aFdxZmZTZjZ2eDVXY3E1WXplTG5Sc2V1UnNORWpSbTcyaGNoeDFsRjhXX0I3V1Z4XzJTWm1oOWZDbWJyclRQT1B0cVJhM3c2RUJjdXJfRjVHa1NJT090aUlkVDBiSkU3b0lKV0tNcTY4bnhpZjF1SDV6ZEFMdXZkRWZUaFJOSGg2dk1raC1WWmJNWGVUX1Y2czM0alhUdjIxekxPN1ZpSVhXMzlhTHN4WGU3S3FIaTJRWDZWMXNYNEVqSGc?oc=5",
+              "publisher": "Morningstar",
+              "ts": "2026-12-03T18:21:00Z",
+              "summary": "集體訴訟律師事務所提醒股東，NVDA證券訴訟首席原告截止日為2027年1月8日",
+              "sentiment": "-"
+            },
+            {
+              "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+              "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
+              "publisher": "TipRanks",
+              "ts": "2026-12-03T21:36:33Z",
+              "summary": "BofA分析師表示看不到晶片需求放緩跡象，同時看好NVDA與MU",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "黃仁勳國會聽證成為當日最大焦點，就晶片走私中國問題承認可能性並遭嚴厲質詢，訴訟風險升溫；但SpaceX合作超級電腦計畫提供長線利多支撐，BofA確認需求未見放緩。整體短線情緒偏空，市場資金流向同業。",
+          "score": -1,
+          "linked_warnings_used": []
+        },
+        "AMD": {
+          "headlines": [
+            {
+              "title": "AMD Jumps 8% on Waymo Deal. Its Robotaxi Chips Live in a $1.1 Billion Segment - TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaU9JSFVMSURDRGF1RVVlZTltZzRjRExhaVN5Um1HSUc2Y3F1VkFNZnlUbXc0bVppX3NnUjNRczZUX3JSWDY5TmZJdHNZSkdneFVxbkpEcWU1SHBpRFBVdHROV2owNnNFQnRYLUowRXFUOXMxbzFSQ1ZmMUdvWnoyWlZJNzFfbmlnR2lON2ozcHZpYk90Vk01eW1tczRUd3UtWW5iUF9fb0daSTlqRWQzT1FxM3A0bXpVZDFYZzlTN2VsTlR1WXgtNmVhTjcyd01tRm01UkdLYkM?oc=5",
+              "publisher": "TIKR.com",
+              "ts": "2026-12-03T16:07:50Z",
+              "summary": "AMD因Waymo自駕車晶片合約消息大漲8%，機器人計程車晶片業務規模達11億美元",
+              "sentiment": "+"
+            },
+            {
+              "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+              "url": "https://finance.yahoo.com/technology/articles/amd-rises-6-intel-advances-160559925.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T16:05:59Z",
+              "summary": "AMD漲6%、Intel漲4%，交易者在NVDA聽證承壓之際轉向佈局AMD與Intel",
+              "sentiment": "+"
+            },
+            {
+              "title": "What Is Advanced Micro Devices (AMD) Gaining From Its New AI Rack Launch? - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMjk2c1dYNmszOEZNMVRyRjE5eUlHdmExTzllVm84cGJvdkxfUXkwT1Y5OGRMbmFHVWFvM2g5eWRwTHRLYk01V20tallENHZGTkNwNENTT0wwUFhTX0xzRnp0S0xwTXlWUnBrVVhrd2xQV2VEQ1pRWVJ3MUEwMWZQVmptb0RIdERRRnNLZkhrVmtKbHE2Y0dJUGJtcW9Gc1dFZzNpdkFfLXR3Qk5YR3lSWFFRSGlyelQ5Z005MHBKOXlVNjlsTVJ1eVpqTHV3MHVNSXZ4NDZwejNCYUZNZ1dZ0gHkAUFVX3lxTE1iTmxUQXJBMEdwNS0wM0VXczhOMFpmd0JnSGhEdW9qMlFkZXBPVUFyMzhyQmJZRC1hRm0yV3BFUlNwZmtDYVBKanRnSmVUdnRBaUEyYU1XX1hsNUdneWxHWnlOVDVrajlTQTZpd1YwZnBVYlRHdjNWMUdFTXNfZmZUVnpSU29zN0R4M2ZLMGFPaVdrc3gwbmhoUE9OSDZsN19oRlhSZ0pmdDdFb2toZjNEQnpPWmpONWRBYURrVVEwZ0pySnc5ZzFHbHdPeXVDa2x0ck5CR2N6d0lHT0lLNkg4WUFCcA?oc=5",
+              "publisher": "Simply Wall St",
+              "ts": "2026-12-03T17:11:54Z",
+              "summary": "分析師解析AMD新AI機架產品帶來的潛在收益",
+              "sentiment": "+"
+            },
+            {
+              "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
+              "publisher": "Simply Wall St.",
+              "ts": "2026-12-03T19:08:25Z",
+              "summary": "分析報告指出AMD仍可能低於公允價值，儘管五年已累漲292%",
+              "sentiment": "+"
+            },
+            {
+              "title": "'Corporate leadership is completely detached from the reality of consumers': don't worry about sky-high RAM prices, the market is freeing up more memory for servers, an AMD exec observes — and gamers aren't happy - TechRadar",
+              "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaWhnS2tzUW00ek5Kalc5cTVaOWUwYmx1X2pVZ3N0X0w2M0hQUjQxSG4ybmpVeU5WSTJzZFVnRUdnVE9RNEFMY0NhMU5lTm9BcVM4b3Z5NXlUcVJZdUo5MnFEZmRpaF9mVUFrTGtsYmU1ODdLZjRCeWZQaUJERU5vcF9BMm4xb21LQnNPR0RNTlQ5dGp2cUVjdVYtMVNPbGVndW1QOXhBcDVEVFFXQ2xTQVhZeXBlaUVpQmlpMTRPT3BZYTNkUnMteEhVeEFXRFQ2OFZtb1Vwck1icldYMEVyVEVfaVY1RXl6MTJOcnc2bE5vejA2Q1dVaVJZazBpS1pjVWxtOEJHaG1RREhtNW44?oc=5",
+              "publisher": "TechRadar",
+              "ts": "2026-12-03T21:00:00Z",
+              "summary": "AMD高管稱PC需求疲弱反而有利於AI伺服器記憶體供應，但遭消費者批評「脫節」",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "AMD當日大漲6-8%，受益於NVDA聽證導致的資金輪動，同時Waymo自駕車晶片合約消息提振市場信心；新AI機架產品與ZenDNN 6.1更新持續鞏固AI推論市場地位。財報顯示營收年增44.7%，營運槓桿良好。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "TSM": {
+          "headlines": [
+            {
+              "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-24-tsm-stock-191244235.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T19:12:44Z",
+              "summary": "TSM今年漲24%，分析師設定2028年目標價590美元，本週川普擬出席晶圓廠動土典禮",
+              "sentiment": "+"
+            },
+            {
+              "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
+              "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
+              "publisher": "The Wall Street Journal",
+              "ts": "2026-12-03T18:55:51Z",
+              "summary": "川普預計出席TSM美國新廠動土典禮，強化在美製造形象",
+              "sentiment": "+"
+            },
+            {
+              "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html",
+              "publisher": "GuruFocus.com",
+              "ts": "2026-12-03T11:21:50Z",
+              "summary": "中國出口管制與NVDA受審醜聞拖累TSMC股價下跌2.62%",
+              "sentiment": "-"
+            },
+            {
+              "title": "Taiwan Matches China As US Supplier. Is Nvidia Exposed?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-matches-china-us-supplier-114100540.html",
+              "publisher": "Trefis",
+              "ts": "2026-12-03T11:41:00Z",
+              "summary": "分析師指台灣已追上中國成為美國晶片供應商，但NVDA曝險值得關注",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "TSM短線因NVDA走私風波及中國管制憂慮承壓下跌，但川普出席美國廠動土典禮為中期政策面帶來正面訊號；分析師長線目標價仍在590美元，財報基本面強健（營收年增50.9%）。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "AVGO": {
+          "headlines": [
+            {
+              "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
+              "publisher": "TipRanks",
+              "ts": "2026-12-03T21:42:00Z",
+              "summary": "TipRanks：AVGO的AI成長在12月9日財報前被低估，AI晶片收入Q3已年增221%",
+              "sentiment": "+"
+            },
+            {
+              "title": "Want Nvidia Without the Drama? Consider Broadcom.",
+              "url": "https://www.barrons.com/articles/nvidia-without-drama-broadcom-bbf7cca1?siteid=yhoof2&yptr=yahoo",
+              "publisher": "Barrons.com",
+              "ts": "2026-12-03T20:05:00Z",
+              "summary": "Barron's：想要沒有醜聞的NVDA替代品？考慮買Broadcom",
+              "sentiment": "+"
+            },
+            {
+              "title": "Broadcom (AVGO) Could Be 33% Below Fair Value After Its AI Demand Rebound - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeXlNeEstX1Q0eUNLR2ZTaUN2X0F5aEd0NW9HWjZhUW9pWTBTV1ZEVFVQUFpyRnZFc0stMm5CUXlmV1JwTkVtUmlZVmpPcWplUGF2eEFLWHJfbWRTdldxTUFfcVM3SlI0bFhTN2lQQk55ZktSaGZSVDN5N3F2U1FGMUt1RHdPOTk3b0ktMjVlQUVVTDlCRXRHN1BVaThBNHNGWE4ta1NlaFIyZEI5S283MUlZalZzNFVsdHVSd1JTWW1xWGV3Wi0xSXB1MEVoQdIB0wFBVV95cUxPcjd5eDA4Zk5XOFI2RDhnN0xWVmx6Y2VNU3B5WVRLQjRNOXkwSzV0OWVUdVMtSE0zZzIxNG03U3ViX0YwSHRYQ1lsb1UzbGRqZlk1SUxvbVBneXpFQ3BZWmRvN2haN2FzRlhJWWFkazBtX3BSNm0xWkgyallBUnJXQl9rLUFvVTBkZWlucll1c1pBR1l0V2U3NDF1YmR5blI1ZHZxSHBYNVVpaHAxOFFkM19mVUUzNXY1SFFlSHp4REFtM0hsNldfc2F4Wm9lMllweHFR?oc=5",
+              "publisher": "Simply Wall St",
+              "ts": "2026-12-03T19:12:40Z",
+              "summary": "Simply Wall St：AVGO可能被低估33%，AI需求反彈清晰可見",
+              "sentiment": "+"
+            },
+            {
+              "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
+              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-promised-21-7-billion-162037391.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T16:20:37Z",
+              "summary": "AVGO承諾2026財年AI業務217億美元，12月9日財報將驗證Google TPU削減的衝擊是否被誇大",
+              "sentiment": "0"
+            },
+            {
+              "title": "Broadcom Q4 Preview: Ignore Google's TPU Cut Noise (Rating Upgrade) (NASDAQ:AVGO) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0pSUHFJTVZjSi1yOEZQakEtT19mOFBGcm5zcU50SFR0S1czOHl3ZWVzYlg3bnlydlYtOTk1SVJweVNSTnZxb3FabDlJVTJHdWJQM0RVN2ZxNjh1MzhkSTBocVBKaDFRWDFmcng2aXlLZjJJcTBzVnBDbXVoRG9HbGFaNUxvY1JwQk1veW9vUmJlV2s?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T16:06:09Z",
+              "summary": "Seeking Alpha升評AVGO：Google TPU雜音應被忽略，Q4預覽偏樂觀",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "市場高度期待12月9日AVGO財報，多家機構一致看好AI晶片業務超預期，稱公司估值仍有33%上行空間；NVDA承壓更使資金轉向AVGO，被視為「無劇情風險的AI晶片替代選擇」。財報基本面AI收入年增221%，前景明確。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "MU": {
+          "headlines": [
+            {
+              "title": "Micron Technology Shares Rise After Goldman Sachs Upgrade - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzJFd2hudFNzOXN1SWpjbUZFQVFSa1ZGZUg4MUNmXzEzdl9KVEljREdiUG1JTE9ENndaWkNWLU5xeXJXcmFwUENDalBnNTdTWEpoSzNYU0JwOWpjcFpFWWpoN2daYTU0OExiLTlTTDk0dldpZ2tiR3NUSDFocElwOWFBZnZOVmtrazMzdkxrNUVuUllrTm03cEVna3Rud2Zkdllv?oc=5",
+              "publisher": "Moomoo",
+              "ts": "2026-12-03T21:03:28Z",
+              "summary": "高盛升評MU至Buy，股價上漲5-7%",
+              "sentiment": "+"
+            },
+            {
+              "title": "Micron Technology (NASDAQ:MU) Stock: 7% Gain Follows Goldman Sachs Upgrade, With 75% of 2027 HBM Capacity Sold - Kalkine",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMFZseUQwQXdJVzA2c0oxSzF1M0Zlc3hnUDBLbXRjTWpTckhtS25RalNqNERLdjFUVS1KMmNIbHNBeUFzS296ZUtQdzJCQTRORTZTMWxna2lLb216eDNVNi1neXpDWWlRc3ZBVEVfVm5hZUFva0lQRGQ4TVByUEQ2cTljM1J5RnBraDBKemFER0JSdkRXRlBhLUwxYlVzRHpXbV9qbHdPNGJNMjdGX0pXN2R5MHZnYzd4bjI3SkdFTTRmbG1IdE4xOGllWURpbU5EaFFDSzhGSG9uUQ?oc=5",
+              "publisher": "Kalkine",
+              "ts": "2026-12-03T19:21:00Z",
+              "summary": "高盛升評後MU漲7%：2027年HBM產能75%已預售，AI記憶體需求確認至2028年",
+              "sentiment": "+"
+            },
+            {
+              "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+              "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
+              "publisher": "TipRanks",
+              "ts": "2026-12-03T21:36:33Z",
+              "summary": "BofA表示MU與NVDA均未見需求放緩跡象",
+              "sentiment": "+"
+            },
+            {
+              "title": "Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-micron-technology-stock-parabolic-175901702.html",
+              "publisher": "Motley Fool",
+              "ts": "2026-12-03T17:59:01Z",
+              "summary": "Motley Fool預測MU將在12月17日財報後走勢加速，AI HBM題材支撐強勁",
+              "sentiment": "+"
+            },
+            {
+              "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-201129552.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T20:11:29Z",
+              "summary": "Jim Cramer看好MU勝過SK海力士，同日SNDK大漲11%",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "高盛升評MU至Buy是當日最強催化劑，強調HBM需求能見度高且供給持續緊俏至2028年；BofA同步背書需求無放緩；市場靜待12月17日財報進一步驗證。財報顯示營收年增379.3%，HBM競爭優勢明確。",
+          "score": 2,
+          "linked_warnings_used": []
+        },
+        "SNDK": {
+          "headlines": [
+            {
+              "title": "Sandisk Climbs 17% as Goldman Backs Flash-Memory Outlook - Timothy Sykes",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzBJSktwcndVeDdfYThzbFQxTnFmdndibFFSNTBmNVRpNXFaOFdNMXdVRFktZlExclVpQ0NWQ0tJMWVFbUtZWTR2UWtKaWktT0xhNFJYQ1ExYUlrT2VtZVhIQ2hKVVdwMkN6bGMyQUdTanpEQkJHdFlDMWU0NzJVVg?oc=5",
+              "publisher": "Timothy Sykes",
+              "ts": "2026-12-03T21:39:00Z",
+              "summary": "SNDK單日暴漲17%，高盛支持快閃記憶體需求前景，維持Buy評級",
+              "sentiment": "+"
+            },
+            {
+              "title": "SanDisk Stock Outlook: SNDK Reclaims $100 as Ray Dalio Boosts Stake Despite NAND Oversupply Risks - FXLeaders",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXFrVDVJWGVCby1tUXdmRjA3bDdzZ2ZIQ0NqaE1tczEtMlI1Sms1VkgxM1hXdmp6aUlYc041cFBTYnRjNVRqenQ1bEZDX2UyYTY1T0tQWWU5alhyNlRYWk9vTlJ1OWthbGpUWDBnOWdpclpyTjBNYjRnWmhIU2JnbDlfbEMyN21FRGlsNE00cEpvdXRSUmhMVFYwaVNCOXplLWtSY2RieWktb3N6VjZhcEY1MHZxSUxoX2x5X3JQdDdKOFB1V040R19jLWlxbWxCaTFyZA?oc=5",
+              "publisher": "FXLeaders",
+              "ts": "2026-12-03T21:04:04Z",
+              "summary": "橋水Ray Dalio大幅增持SNDK（從317股擴增至66,756股），儘管NAND供過於求風險存在",
+              "sentiment": "+"
+            },
+            {
+              "title": "Sandisk (NASDAQ:SNDK) Stock: 13% Rally Reflects a Shrinking NAND Supply and an $11.03 Billion Quarter - Kalkine",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUGxxcEFxc2hUSUFxbmZQU1FKMGdVNVE5RWlfOS00TF9YUDU4MUlvZjNGUWVvQmoyMXRyVkhTT3pfQmQ4LW9FVXQ4c3hNdldZQi1aRHE3MzdIZU9mblRpZ01HenNWbEFCMnI2a3dYZnVlbHRvS0FENjFVLVVWVHJQRnhaZVNncXdpVUxhX0V1bEVyYy0wNnp3ZjdmX3BjMEM2UG1CQ1RRc2d3X0NOSmtLRHNmMUdKUUFJRWhKOUstTDJPVmNfVXA2anNTTGUxZw?oc=5",
+              "publisher": "Kalkine",
+              "ts": "2026-12-03T19:21:00Z",
+              "summary": "SNDK單季營收110億美元，NAND供應收縮推動13%漲幅",
+              "sentiment": "+"
+            },
+            {
+              "title": "SanDisk’s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200 - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkFQQXVvVGlWSTdnN0UwcTVoVmZRWnhtNW1VRHVkZ014bENEV0ZMaWZHSlVqOTRqT3pmcmlNaXNkdnZMMDc0dV9rWk9tdF81blZUUVZuYmhwZUdoSm5zZmp5WFlEeV9tQ1hXY1g0SlZZZnh0Zi1zQk1ua0Q5WDdRMWY2UUViUVczNGd4NlhXQ0lNWTdw?oc=5",
+              "publisher": "Yahoo Finance",
+              "ts": "2026-12-03T17:45:19Z",
+              "summary": "分析師看好155億美元回購計畫，預估股價從90美元上看200美元",
+              "sentiment": "+"
+            },
+            {
+              "title": "Goldman Sachs Maintains SanDisk(SNDK.US) With Buy Rating, Cuts Target Price to $180 - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMndHejdDdC1qSkVfZVRhbGFoM2dYZklVNloxMVFrZDl5ZHhqajhNZ0lNUmJYRGhRaFFTU0N3ZGtGb1l4Y0s5a0xNbzBnM19jSF9ONS1HNUJsYUdYX0pkSk5FemdwWnFNQW5XdjlveWJleVRSSnJXdUFWTENoOHZYQ3RJSWZWX2pvN2tLU280QWpEUklNVzFsdU1wS2pkQmloaEhMYTJ0U3gzRDQ1QWEw?oc=5",
+              "publisher": "Moomoo",
+              "ts": "2026-12-03T13:39:28Z",
+              "summary": "高盛維持SNDK買入評級，目標價下調至180美元",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "SNDK當日大漲11-17%，橋水大幅增持、高盛維持Buy、AI儲存需求強勁三重利多共振；155億美元回購計畫提供強力下行保護；財報顯示營收年增378%、淨利率73.4%，基本面極為強健。",
+          "score": 2,
+          "linked_warnings_used": []
+        },
+        "WDC": {
+          "headlines": [
+            {
+              "title": "Western Digital Corp Stock (WDC) Moved Up by 3.38% on Dec 3: Facts Behind the Movement - TradingKey",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhtTzlVQ0dzR0tDOUVxT1ppOGNWdzZrTTFqM1Z2ZmstNG1MbHM4dDR0NldWTnNiUFNvNGRtQ0ttcmltdkRCcHhNUTkzWFhDSnBXb3YydmFZa1ZCZUxxSUduRmJPdGVOdDRaaUR6Y0IwVXNzSFJjN2hSbjZWTExrUm1XMmU1amhmQ3c?oc=5",
+              "publisher": "TradingKey",
+              "ts": "2026-12-03T20:15:32Z",
+              "summary": "WDC當日上漲3.38%，AI儲存需求改變投資敘事",
+              "sentiment": "+"
+            },
+            {
+              "title": "Goldman Sachs Adjusts Price Target on Western Digital to $400 From $540 - marketscreener.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3BxMi1KY0NUZVFaVTBkd1lzTUEzTnhFWGRsSU9HampPRW1OQm43dHhXT2ZSWlRRMy1XTHo0NThGbXdHUW0xd0RWeVo5Nk9YNGlUSlBoQ0FRaGUybS1NR1pOQWlBRkdPUlJQRmJFWkVsUEpFU0hubHpCNHpqZ2J6Zk5EY0RDdmk0aEVMRzV1Q2tzOFUxeWpnN3dNZTY3aDRhdVhpZThldUYxWUVLbVBOWGhaaXpUVDZkd3ZseDZXVQ?oc=5",
+              "publisher": "marketscreener.com",
+              "ts": "2026-12-03T12:12:54Z",
+              "summary": "高盛將WDC目標價從540美元下調至400美元",
+              "sentiment": "-"
+            },
+            {
+              "title": "Is the Memory Chip Boom Over? NAND Prices Just Cracked",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/memory-chip-boom-over-nand-131318190.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T13:13:18Z",
+              "summary": "NAND價格開始鬆動，市場擔憂記憶體週期高峰已過",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "WDC雖隨板塊反彈上漲約3%，但高盛大幅下調目標價（540→400美元）及NAND價格鬆動的疑慮形成壓力；相較同業SNDK漲勢遜色，財報顯示營收年增55.5%但後市能見度有所分歧。",
+          "score": -1,
+          "linked_warnings_used": []
+        },
+        "STX": {
+          "headlines": [
+            {
+              "title": "Seagate Technology Holdings PLC Stock (STX) Moved Up by 3.05% on Dec 3: What Investors Need To Know - TradingKey",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVF0cTNwSFhBOG92Tkh5akE4VHFkVVRhSi0wYmFHX2xBTTVmSXZMUHFzcXhmOE9qV1hoR3otd0xMTGJyM25IMUltRzBuUmZyalNLbXU3TGp1clc2SWdydGc2eXVQZ1NKdGFhUUlIZGJNU1JjWVVWQ2NCZFFVZmFjU29LdURhZUlSNFE?oc=5",
+              "publisher": "TradingKey",
+              "ts": "2026-12-03T18:15:33Z",
+              "summary": "STX當日上漲3.05%，受惠於整體儲存板塊回升",
+              "sentiment": "+"
+            },
+            {
+              "title": "STX Downgraded by Goldman Sachs to Neutral, Price Target Cut to $700 - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVc2SHlBTWItYzllTFpDNXRGT1ZJXzFuNUtpZHRlSWhmVmptQU43ckFOeVh5UVF5azJIYWtRMnIxRGFHWDlZdTB1bXhqX0U4d3dibXhZRHh3d24yZFVfZW9ZcGNoZ19zRGc2c0I2Q3VLeWtKUVNMT2N5S3BCd3NPTWxULUFvTUlQRzlKZGlBZlBKdFU4R0FicDltbEllYjRSMlZUTV85STk?oc=5",
+              "publisher": "GuruFocus",
+              "ts": "2026-12-03T14:06:34Z",
+              "summary": "高盛降評STX至中性，目標價700美元",
+              "sentiment": "-"
+            },
+            {
+              "title": "Seagate's CEO Says Earnings Hit A Record. True?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/seagates-ceo-says-earnings-hit-123345494.html",
+              "publisher": "Trefis",
+              "ts": "2026-12-03T12:33:45Z",
+              "summary": "Trefis：STX CEO稱毛利率創歷史新高，但分析師提出質疑",
+              "sentiment": "0"
+            },
+            {
+              "title": "In 27 sales under a trading plan, CEO Mosley sold shares of Seagate (STX). - Stock Titan",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdFJmazdMOUFTR0thVmVKZmdrbGFnN3BsbTZXbGdEUEtmV0dGbmlxS0pLSHhXS2gwTnRkN2hWYklVU3ZhQllPTlBaWlc0ejhkc3BGYzVaY25xYjNUU3BxT2U4ZDdvbG1Rb0tVNTR3Z0NjQk5LS1FGMmw0eWRPZVRnQTlEOTFFZ0VDc3JTVl9wNDJuOVJVR0hubndjTk54T08zR2M2bU4zalpNY0NLMThwbDRBWHhGeU5mLTlrMFNlSy1oZw?oc=5",
+              "publisher": "Stock Titan",
+              "ts": "2026-12-03T21:37:42Z",
+              "summary": "STX CEO Mosley按既定交易計畫出售7,731股，法務長同日也出售持股",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "高盛降評至Neutral、目標價700美元，疊加CEO與法務長同步依計畫減持，使STX短線情緒偏空；儘管今日跟隨板塊小幅反彈，但相較SNDK/MU明顯跑輸同業。財報雖顯示毛利率年增15.7pt，但Goldman已轉為觀望。",
+          "score": -1,
+          "linked_warnings_used": []
+        },
+        "COHR": {
+          "headlines": [
+            {
+              "title": "Coherent Soars 41% in a Week as AI Optics Rebound and a Director Buys More Than $50 Million of Stock",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-soars-41-week-ai-163613336.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T16:36:13Z",
+              "summary": "COHR一週內暴漲41%，AI光學板塊大反彈，董事購入逾5,000萬美元股票",
+              "sentiment": "+"
+            },
+            {
+              "title": "Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climbs 5%",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-applied-optoelectronics-rise-6-174958191.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T17:49:58Z",
+              "summary": "STMicro收購光子新創帶動AI光學族群，COHR當日再漲5%",
+              "sentiment": "+"
+            },
+            {
+              "title": "Lumentum Soars 6% With Marvell as Chip Rally and STMicro’s Photonics Deal Lift AI Optics",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-soars-6-marvell-chip-180551755.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T18:05:51Z",
+              "summary": "Marvell、Lumentum領漲帶動光通訊族群，STMicro光子交易擴大AI光學敘事",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "COHR是本周AI光通訊板塊最強標的之一，一週累漲41%，董事豪砸5,000萬美元增持更強化信心；STMicro收購光子新創持續點燃板塊情緒。財報顯示營收年增49.9%，但需留意營業現金流由正轉負。",
+          "score": 2,
+          "linked_warnings_used": [
+            "營業現金流由正轉負，現金生成能力惡化"
+          ]
+        },
+        "LITE": {
+          "headlines": [
+            {
+              "title": "Lumentum Holdings Inc Stock (LITE) Moved Up by 6.00% on Dec 3: A Full Analysis - TradingKey",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGxydTlxck5hV3NsQldDMEJ3V1dRTkpTakNMOVYxR3NzQnVJTGkzZVJWaEhQTlE1Vlk5WmRmYjFfUVJPbzhjOC1uamp0NUFaSkhyVkd3ZWJ6N3E2SVdTVExnMS1NMGpOdEk1b1c2eWQ5SzJEb193ekJXQW5wX1o2Tm5hX2JkZG0zNEVj?oc=5",
+              "publisher": "TradingKey",
+              "ts": "2026-12-03T20:15:37Z",
+              "summary": "LITE當日上漲6%，受惠Marvell-Lumentum合併案與板塊連動",
+              "sentiment": "+"
+            },
+            {
+              "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-rises-5-chip-stocks-211207472.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T21:12:07Z",
+              "summary": "Marvell漲5%但市場對Lumentum合併估算仍有疑慮，Marvell CEO稱「對2027年前完成交易越來越樂觀」",
+              "sentiment": "0"
+            },
+            {
+              "title": "After Marvell’s $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight",
+              "url": "https://finance.yahoo.com/technology/articles/marvell-80b-lumentum-bet-stmicroelectronics-090439685.html",
+              "publisher": "Stocktwits",
+              "ts": "2026-12-03T09:04:39Z",
+              "summary": "STMicro收購光子新創利好AI光學族群，AAOI、COHR、LITE同步隔夜上漲",
+              "sentiment": "+"
+            },
+            {
+              "title": "Why is Lumentum stock surging today? By Investing.com - Investing.com India",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamhGZ0hsN2F5elFqZllNdnY5WjY5ZUcyRTczcUtPZDBSNFZ5RmpRT1dQLU5ac2RvT2RRMVJMU3kxVmxWSjNYSFhRMHFtdWpaVk14Z0NnaHJKaThBR2I4MWt1N1NpeW9RMzRNTW1YRHNsR3k3UlVEenY1bVlWamlaNzY1RVV3NDVJYnp2elN1SVJieFB1aDFHcFgxUEo?oc=5",
+              "publisher": "Investing.com India",
+              "ts": "2026-12-03T15:14:04Z",
+              "summary": "分析師解析LITE今日大漲原因，AI光學需求與Marvell合併題材並行",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "LITE當日上漲6%，Marvell合併案持續炒作疊加STMicro光子收購案帶動板塊情緒；Marvell CEO對合併時間表持樂觀態度，但部分投資人對交易數字仍存疑。財報顯示營收年增136.5%、淨利率28.5%，基本面極強。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "AAOI": {
+          "headlines": [
+            {
+              "title": "Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climbs 5%",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-applied-optoelectronics-rise-6-174958191.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T17:49:58Z",
+              "summary": "AAOI隨STMicro光子收購案消息上漲6%，AI光學族群全面受惠",
+              "sentiment": "+"
+            },
+            {
+              "title": "Applied Optoelectronics (AAOI) Stock Still Looks Undervalued After Its 6.3x Five Year Run",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-aaoi-stock-still-121350536.html",
+              "publisher": "Simply Wall St.",
+              "ts": "2026-12-03T12:13:50Z",
+              "summary": "Simply Wall St：AAOI五年漲6.3倍後估值仍被低估，成長動能持續",
+              "sentiment": "+"
+            },
+            {
+              "title": "Applied Optoelectronics: Too Cheap For Its Growth - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHVCR19oeTBjNUgwZkVaeGVMTTRrNHpOd01WZGtPMmY4S0RkQzhPTE1jaHpHM1Z5TDdXRFFCNjE5M0pMNlB6bFhydFJ6b3l5MVpjZW9qQ3BjS3gyRzlScDNoWVVyVEhOYkJ6UGZRc0xPMzd5MmcwVEpEQlNhMkpKODQyLXR5Wk1PenFzZHNCWEhqeG8?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T10:59:59Z",
+              "summary": "Seeking Alpha：AAOI股價相對成長潛力仍過於便宜，維持樂觀",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "AAOI受惠於STMicro收購光子新創題材及AI光學板塊全面走強，當日再漲6%；多家分析師一致認為相對成長速度而言估值偏低（財報顯示營收年增127.5%）。短線與中線情緒均偏多。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "AXTI": {
+          "headlines": [
+            {
+              "title": "AXT (NASDAQ:AXTI) Stock Price Up 10.1% - Here's Why - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHJTTTBWd3ROSVF6Um1wNU11Y0pFZ25EdERLd3NORTdIc0c5OWRnMWVzOGF4YmRQNGRHUjVwUHhMcVF4MXMtUU53dEVwaUk0VW51dG1TVDFWdExOeVVxcE5UZW9WZjNGOVhoQVBaeDFJOG1TLTMxM1hXMUhyR3NrMkZGZUNoem5yc2ZwUm5CdjZEUkZNNkJ1M2lUdWN2UE1ySnUzYkVqVQ?oc=5",
+              "publisher": "MarketBeat",
+              "ts": "2026-12-03T17:26:43Z",
+              "summary": "AXTI股價上漲10.1%，MarketBeat分析背後原因與AI基板材料需求",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "AXTI當日大漲10.1%，受AI光通訊相關材料需求帶動；財報顯示營收年增162.6%、毛利率年增33.7pt，基本面極為亮眼，股價走勢與板塊情緒高度同步。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "META": {
+          "headlines": [
+            {
+              "title": "Meta faces EU fine of up to 6% over scam ads on Facebook and Instagram - PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzFkRWpBQVZRNllYMVJBeloyQ3FfWUs0Y1ZXMjVKdFNCY3FoclF1cUU1VXZfVHB2VVBseWJVZVoyWnZkM2FFMF9mZHEtS2JSNm00dnUxbXhuSWswLVM0WjVaVlhTdTdkSmJ1eFFxalpPb1gwZkhlVjE2Mk5LVEdKWHFiNlZ6V3J1OENwanBYb2U?oc=5",
+              "publisher": "PPC Land",
+              "ts": "2026-12-03T21:57:37Z",
+              "summary": "歐盟認定Meta允許詐騙廣告出現在Facebook/Instagram，可能面臨高達營收6%的罰款",
+              "sentiment": "-"
+            },
+            {
+              "title": "Meta's Muse Charm is so popular, it's reportedly reviving the company's smartphone and smartwatch plans - 9to5Google",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWklNSzhiODk3UGpxM0xsbDR6d21XUVZBa3paVVpDOHo1c0RHT3AxVF9RcUVtWFhpajNxT2p0UzVjeFRFRmJMWTJBa3NtQm9IZGd0dEthZXV4TjlCZzZtRmM0aUt2dFVsTmRQb3RpR1B5VkozbGJLa0prc3hJd2NBMEYyRGRMYmxxcmZWX3NuNXNwSXRHakZSbzV1ZGFLTnVrbTRZUnFqWlM4MkFGeUoyTTdGcWdhNzcwZmNkWTZmVGl2bFVxTDlaeWU5b2FORVE?oc=5",
+              "publisher": "9to5Google",
+              "ts": "2026-12-03T21:49:00Z",
+              "summary": "Meta Muse Charm熱銷超出預期，傳公司正重新研議開發智慧型手機與智慧手錶計畫",
+              "sentiment": "+"
+            },
+            {
+              "title": "Meta's Muse Turns Holiday Shopping Into an AI Test: Shopify Orders Jump Sevenfold as Amazon Blocks the Agent - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pcm9SX1hkaHBobmQ1WmVjemJuaXYwamNyY1MzNHpPczBTaDF1UzhkczUtaG94d0lmZm43bk5QbjQ2RzExWjU1dG9aWlc1MjVTQlVvTDB5S28zNEpmUDZ5b2ZCeU93b1hZcnBpRHNDUEZRdDBpV1E?oc=5",
+              "publisher": "BigGo Finance",
+              "ts": "2026-12-03T20:25:00Z",
+              "summary": "Meta AI代理Muse帶動Shopify訂單暴增7倍，但Amazon已封鎖該代理程式",
+              "sentiment": "+"
+            },
+            {
+              "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1EtZXZsQ2FiRHc3SF95Q2FJVnVyVG9mMkpLWGVQRHFiN05OUDAxMkVCOUc0Ul9jZ0ZrNFdTZGhmNC1ZVER0cWVuU2tSa29SWHJ5Y18yN0d5V3ZtV19mYXQ0aEhhXzlYU2lwbFdDNWRPTTNXTVBEZlVYSGhEd1BqQVlLOHp5Mjk4VUtxck9kRUh0MUxQc0dhY3JubDMzRjVSY1FsVw?oc=5",
+              "publisher": "Yahoo Finance",
+              "ts": "2026-12-03T19:07:56Z",
+              "summary": "Meta接近與Google-Blackstone合資企業簽訂AI晶片租賃大額協議",
+              "sentiment": "+"
+            },
+            {
+              "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDVpNXhtb19Ca1dvR0I2Z1E5RFpLTU4wVkRoaE5DSmUyeXB1eFlaZTRTRU5icEhhNk9Qbl8tSUoyQkZTNmc3MlB1VVpnY2x5NkRVTlIwcTh4WGJaeGZMX1JOMHNObFpPNGl6R3FsV0dvSi04LXRwTUpkN2FRUHlQMEd0QnQtd0RDbG1MTGpNcw?oc=5",
+              "publisher": "The New York Times",
+              "ts": "2026-12-03T19:11:33Z",
+              "summary": "《紐約時報》：Meta被歐盟命令保護用戶免受AI詐騙廣告侵害",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "META雙面夾擊：歐盟詐騙廣告監管罰款威脅（最高6%營收）構成短線負面壓力，但Muse Charm熱銷帶動智慧手機重啟計畫、AI代理購物爆發、及AI晶片大額租賃協議均顯示長線AI商業化加速。整體偏中性略偏多。",
+          "score": 0,
+          "linked_warnings_used": [
+            "毛利率年減 -2.7pt，留意成本壓力",
+            "營益率年減 -20.0pt，營運費用控制需注意"
+          ]
+        },
+        "GOOG": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞（詳見GOOGL）",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "GOOGL": {
+          "headlines": [
+            {
+              "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+              "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+              "publisher": "Simply Wall St.",
+              "ts": "2026-12-03T20:14:39Z",
+              "summary": "Alphabet宣布在喬治亞州投資170億美元建設新資料中心，強化AI基礎設施佈局",
+              "sentiment": "+"
+            },
+            {
+              "title": "Alphabet (GOOGL) Unveils Gemini 4 Neon, Is The Stock Overvalued? - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRF9LdWVHaW9oWVBsTnZBYzQ2d3o0VXE5TzBnUHZyXzRQb0NuN0lFVENnUzNrRHVQbUY3RGJkekRPTFVzQjRMT1dVMG4xZVpHcWk3a1JkLVdsd045bXlaQms4V1hzTXFXLUhUM1QxWS1DdDRTcFdPSHROcnhtWlRUSTJoWmkyTkwxZ0E1ZHpPdW4xVm5SaUFMMmRVT0JkTDhLQjlKd2NSclA1eXdJMnhQalJQeXNTNjJzOUl4dzNFQld4cTDSAcgBQVVfeXFMUDhZaFQzcXRId25aUFNnSS1DbTd0clQtQXhvcHpvY01Zc29mVDViMmRrMnEtMjQwS1VJM19EaEQ2Z3licW94d2w4ME5Jem43cE4tVEJOb1B6TC1NUUxacnZGeGE5TGRsQUF6ZUZ4Si1DcHBNM2diLWxlN2Y2RG5aWDZuOEphYW1HVHNxcDlRYkJZNnpvczNGYnZ6VGVtdWh0YU9PSy0wSHNQSENpMEozcXVudklYdTRKYWdEbGhqUHhDMmlzeEZ4cEo?oc=5",
+              "publisher": "Simply Wall St",
+              "ts": "2026-12-03T19:11:49Z",
+              "summary": "Alphabet推出Gemini 4 Neon新模型，分析師評估目前估值是否已過高",
+              "sentiment": "0"
+            },
+            {
+              "title": "Alphabet Unveils MedGemma 2 Healthcare AI: GOOGL Stock Analysis - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnVqanNIeElDQUpuQUFmVm5sRXI3YjRUaUVJdjhVUjZLVVlWTDJVLWQ2YVE1ckhnZHFVc1dsT0hFaEhGMlRwamU0TEtmd3UwSFp1and2ZlhtQjQyZmZkYUJKVXNMQnYxZHFFWi1ORklFeFRLUDQwTGtLY2Z1SENQRnpjMTc1YUU2M2FMeldBbkQ0OUQtTDhpeHZOUllsUlNZeGxv?oc=5",
+              "publisher": "GuruFocus",
+              "ts": "2026-12-03T18:07:43Z",
+              "summary": "Google發布MedGemma 2醫療AI模型，提供26B MoE與邊緣E4B兩個版本",
+              "sentiment": "+"
+            },
+            {
+              "title": "Waymo Weighs $140B Employee Share Tender; What It Means for Alphabet (GOOGL) - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMl96aFU5dlJqRnhzWUVIMV9ZZEJFNEJDWDNMd1hRNS1xUEE1N0V1RnUwN29TdTF4dE5CclQyMkhaWG1HanZjUUxnRDJta1BhMXgtTk41WVlwN3ZNMl9FNlVqd3l2eWJEUUdDaHF5bWpxeDNMU0lYazRnaVpRcGVGbUg3SzkybE1qbjVGVFRZWDcweTJwVTAyU21RVlhjeElxUV9Za25vQ3QyWnctbjdHSg?oc=5",
+              "publisher": "GuruFocus",
+              "ts": "2026-12-03T21:18:47Z",
+              "summary": "Waymo醞釀以1,400億美元估值讓員工套現，Blackstone與Sequoia傳擬領投",
+              "sentiment": "+"
+            },
+            {
+              "title": "Google Undercuts OpenAI and Elon Musk's SpaceXAI With Faster, Cheaper Voice AI - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnB3Skt3TWU4aHhIU3VkTUJwcnRCaEUxNm9NNnNORk11Qi1McXpodlFxd0xrTWRLbHJ3Mnl0QlVsV21Ianp6bUZ0Y2pvY1U3NUZkamZUNEFYcnpQLVptbGVhZExCTHBPVnp6QjBxTkRNdmlQQ1liTnpXYUZhbGxwV1dSQ1lZMWxuR2tqRkhsczhUSWN1Vms3cWZXZHhfbkU?oc=5",
+              "publisher": "Benzinga",
+              "ts": "2026-12-03T18:46:02Z",
+              "summary": "Google推出更快更便宜的語音AI，直接對打OpenAI與馬斯克SpaceXAI",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "Alphabet持續密集發布AI產品：MedGemma 2醫療模型、Gemini 4 Neon、AI遊戲創作工具Pillowfort；Waymo估值達1,400億美元且有大型基金擬領投；170億美元喬治亞資料中心投資案確認長線AI資本開支承諾。",
+          "score": 1,
+          "linked_warnings_used": [
+            "淨利率 20.7%，年減 -13.4pt"
+          ]
+        },
+        "ORCL": {
+          "headlines": [
+            {
+              "title": "Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock. - Barchart.com",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXZqSzlVYlZjQVVmUHpfT3FMVFZQTzRvaVZyVGpfN0JHVUZ4WkJKNDhtNkszYUNBbWlKWkoyQjhEei1Iam92MDNraWFROE1Hdlcyam5qWTFGeWpvRGxsajFBeU5zMV9GeERpaG95U2xGbkNOcGZCcU50MWhxd0xJaHpvclptVWtrYXNkWmJreE5ENHFyUjkzcmpyX3FlSGxLSkFWSjZnQUloWVVYZVdDTGNGQlgyOFpha3dvRUo4d3UtY28?oc=5",
+              "publisher": "Barchart.com",
+              "ts": "2026-12-03T16:00:13Z",
+              "summary": "Oracle信用違約交換利差創歷史新高，市場擔憂其財務風險攀升",
+              "sentiment": "-"
+            },
+            {
+              "title": "Oracle Stocks Slide 2.5% as Ellison's Pledged Shares Climb to 413 Million - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzV6NkdJay1YSU1WQUxfVktHcHZrQXBiMDIwUEFVcjVHNTN3VVYtekxuMmR3cEdiZ0ZWY2h6R0dzbWpicWZDTGJsM0x3eUhyTmxyUXBrTzc3T3VqV00zWHJBOVEwd0pxVm5iRTNsYkgtY0VIS2ZVVWFWUXkxY01PQUIxemlTbzltTHZPVXpLdGEydDZEQURPTU9QMUZpdWVlREpFcXpwUHY4UEpvQnNMaGpLOHpBdVVtM255V2dzQ2htY1o1ZWVlQzhrVGo?oc=5",
+              "publisher": "TradingView",
+              "ts": "2026-12-03T15:29:44Z",
+              "summary": "Ellison質押股份增至4.13億股，Oracle股價今日下跌2.5%",
+              "sentiment": "-"
+            },
+            {
+              "title": "Oracle: The $664 Billion Backlog Makes It A Strong Buy Despite Credit Risk (NYSE:ORCL) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc1loWm9DRkg5TVE0M1p5VnhDTDdJNHdxT29RangwdjZuUUs4MXJtdWJuOWJGVDJybUsxeFNzbzhST1p4MUlvdUJRUzRPYzBRQ3pqcmtEUEF1c2huZm9MejgxTlJGVXhLbkxESjZRWXlaeUJEeVdqeXVxZjhoekw3S2o5RlQwNkFGM3lWbWc5LXJJeF83MHpNTjNPSkRycEduRTFOU295VnJFZXo1NlJaNmN5OA?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T13:39:47Z",
+              "summary": "Seeking Alpha：儘管有信用風險，6,640億美元積壓訂單使ORCL仍具強力買入理由",
+              "sentiment": "+"
+            },
+            {
+              "title": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk - AOL.com",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWJzXzdDLWpNMlhEdm5xdlVYcjFLUENMc2R5SGxzY1hxMno3d3F0RkstMDJleTNqZElheVBHTUxxaVc2NUFySTFad2E0Wk9ZZEUyclNtQVZDeFdvRWR1YURkM01wTmN1N2QtbFlUVzNvOUxuVFg3SzU2ZmVhS2JGRkZjUmI?oc=5",
+              "publisher": "AOL.com",
+              "ts": "2026-12-03T12:38:32Z",
+              "summary": "紐約法官允許Oracle債券持有人訴訟推進，指控公司隱瞞OpenAI投資風險",
+              "sentiment": "-"
+            },
+            {
+              "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal - Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0JMTG42RGZTWG1XckNnNmVzSkdIeTY2amZhT1FMZVdsVjJUWU5QdktNcnV0QVF5S2pINWRNaGs1YXVjLU9SU0xCTUJoaUVmcnhaaVprZ3hjWnZWYnhVd3Eza213YkVzWHZBTURPaGNfbm1Td0NzTmhOaW1nZXRaSklDU3NrSWNtZEpLcXQ2cGVmUmptam8tOXlKVkgxZjZYUDVKUnlibjE1eDVuNFRCa0xR0gG3AUFVX3lxTE5jTFlnZ3lCV2ViR1RZQnRNNm1xcGZUcTJRd0M4OHRfcmZqMlpONmdmck5CbW9wUFE2b01GakZCaHYweUljeTlDSGFVUGlTY2E3a1c3WVFpUjY3MVhpOWtzTkx3SEpQbEI1ckZPdjkwazNaUks3WkdVT18yWWl5aTEtdzlKdkUxdndIdkhRZnhiSnR5MWNsZ0ZjdkR0ZkVtTmtnakNVcHl0REFwdUJBTnVmZHlWLTR1Zw?oc=5",
+              "publisher": "Al Jazeera",
+              "ts": "2026-12-03T11:53:55Z",
+              "summary": "川普網路主管人選在宣布70億美元ORCL交易前購入Oracle股票，涉嫌內線",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "ORCL今日面臨多重負面壓力：信用違約交換利差創新高、Ellison質押股達4.13億股、債券持有人訴訟推進及內線交易疑雲。儘管6,640億美元積壓訂單提供長線支撐，短線風險明顯偏高。",
+          "score": -2,
+          "linked_warnings_used": [
+            "毛利率年減 -7.3pt，留意成本壓力"
+          ]
+        },
+        "PLTR": {
+          "headlines": [
+            {
+              "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+              "url": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
+              "publisher": "Investor's Business Daily",
+              "ts": "2026-12-03T21:13:04Z",
+              "summary": "PLTR股價監測多個買入點位，華爾街持續關注動向",
+              "sentiment": "+"
+            },
+            {
+              "title": "Palantir Is Down 13% From Its High. Here's the Price at Which I'd Buy",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-down-13-high-heres-164501582.html",
+              "publisher": "Motley Fool",
+              "ts": "2026-12-03T16:45:01Z",
+              "summary": "Motley Fool：PLTR距高點已跌13%，分析師點出理想買入價位",
+              "sentiment": "0"
+            },
+            {
+              "title": "Palantir Technologies (NASDAQ: PLTR) Crosses $1 Billion Operating Income Threshold As Commercial Revenue Surges - Foreign Policy Journal",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVnVzaUNlallZbEt6MF9WRlFLeXB1aUlaVEZkR0xzWlNPZ2NfcHNnX3A3U25GNFRFUmJ3YVNQdnlPSkZkUzVrbG11SkxGU2xDLXFvcXZDMkF2UTlpVWtBTUZCbmtoR2dwLXhkRUt0eEl0MUxGb29wdmdtMTdSNVZ3SVlDSEd4N19OUEFNbDk0SzVBMC1XQUhQbVBVbDhuODJmS3ozd3FqODc0ZHE0bE10Y01TcGpmY3lHZW82WU1KVWltMjRvZVZ6VHE5Vm5zLXhkX0JoOHJjVGRUV1ExaGo5XzhrRUVLU3QtQVR6Sw?oc=5",
+              "publisher": "Foreign Policy Journal",
+              "ts": "2026-12-03T01:25:00Z",
+              "summary": "PLTR商業營收激增，首次突破10億美元營業利益里程碑",
+              "sentiment": "+"
+            },
+            {
+              "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2ZtM2FYOTZ4VHRiOWNKQVBGVkszMnY5ZFBJUnZ0S3ZlZWZsUlpFOFc3RXV5UDlva3BobUJEeFlXRm5nbkU5bzRESnNsNWJ6b3I2d29nU05fN19naFpPNEJpQWxHNUZlZnVtbHZzVTByNU1xQUJFekU2N2Y3bElVT3hETEtPbFZsX25QMkg2SlJSLUd3bHBWZQ?oc=5",
+              "publisher": "Yahoo Finance",
+              "ts": "2026-12-03T08:01:13Z",
+              "summary": "Cathie Wood ARK Invest小幅修剪PLTR持倉",
+              "sentiment": "-"
+            },
+            {
+              "title": "Palantir’s Revenue Jumped 96%. Its Bookings Grew 6%. February’s Report Has to Close That Gap",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-revenue-jumped-96-bookings-160539793.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T16:05:39Z",
+              "summary": "PLTR營收年增96%但訂單僅增6%，2月財報需彌補此一差距",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "PLTR財報顯示營收年增95.9%、淨利率48.8%，首次突破10億美元營業利益門檻；但訂單成長僅6%遠低於營收增速，2月財報需補足缺口；ARK小幅減持，市場靜待進一步信號。整體偏中性。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "TSLA": {
+          "headlines": [
+            {
+              "title": "Tesla, SpaceX deal may come before Christmas - CNBC (update) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMTd1b21VbmpSd1FPVk5pSlJCR19pczB3WkpCcXBqOTZIWTJKWDFuRDVNd2I4WWxOdkVSNjVOVFVFaVJCSE1fV0pSSncxblkyTkRieThNelhnem1ldWFOV3pqT0hGUG9PNVE5NDg4NFF4RzZibzVpVlBXLTRwc2R1eXc5cnZWdzZtUlRGQ0NFbENxdw?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T21:31:22Z",
+              "summary": "CNBC報導Tesla-SpaceX合併案可能在聖誕節前達成協議",
+              "sentiment": "+"
+            },
+            {
+              "title": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’",
+              "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
+              "publisher": "Yahoo Finance Video",
+              "ts": "2026-12-03T21:23:50Z",
+              "summary": "Tesla董事長確認「尚未達成合併協議」，但談判仍在進行",
+              "sentiment": "0"
+            },
+            {
+              "title": "Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjRMS0tDSUNBNVlMUTU5VTUyX0FQenRoR2dkSElfbTZsbkctNncyNTRGV2dORGtwdk1CbjhZTWFXSFBGQlBKQWtHNlRFRHd3TmZ0M2szM0VCeXJITVJGR2dteTdpdGhnQzBXVnZlc0xJLUdHYjhJRUlNa0RxQUhJcm5BX0VmaWt3SFNOdnUxWDFXVkVVaS1QVm9QZHQ?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T21:35:51Z",
+              "summary": "Seeking Alpha以SpaceX合併不確定性為由下調TSLA評級",
+              "sentiment": "-"
+            },
+            {
+              "title": "Tesla's Germany November Registrations Rise 257% YoY - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2NIV01kWnA1dWNQbTdQcEFnRXVaWXpYdFFXcGxGdUg2WGxoYmNQSlZhZUtPXzdCRTdXQU5uRUhQYkhkeWYwQ1U0aU8wYXNGQzRKU2J3T1R3d0w1TTZiSnFiM0ZZOV9SQXFzUlloY184Qnc1RkdPMVFkU2VUeEt2R0YwSzBXX3JfN3pZRFpXUm95Tl9STEd0a0ctaw?oc=5",
+              "publisher": "Moomoo",
+              "ts": "2026-12-03T11:50:51Z",
+              "summary": "特斯拉德國11月銷量年增257%，歐洲市場強勁復甦",
+              "sentiment": "+"
+            },
+            {
+              "title": "Tesla faces potential millions in damages over racial bias at California plant (TSLA:NASDAQ) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWtERW1VaUk4Nm1OblJCQzhLaHVqYXc0WEdPSURtN1BQUTQ5NW5VVWRleVlJWVlWOXlOWmx6V3M0N3Q5M2tQUlJWVE1JVzVBaHJJemRxLXd5bG4tUWdYYUxITmJWQWthN2dIb1QwZ3FJaExRRHRVUjhmeERUaC1JMkhuOV9PWE4yS19UVzlGOFBQdmZXQzBzNWpObmFqeHJCWkQzS1F0dXE4VDdfMXhsSF9fdFE4V3c?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T20:05:50Z",
+              "summary": "Tesla面臨加州工廠種族歧視訴訟，潛在數百萬美元賠償",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "Tesla-SpaceX合併是當日最大關注焦點，市場在樂觀報導（聖誕節前有望達成）與不確定性評級下調之間拉扯；德國銷量爆增257%提供基本面支撐，但種族歧視訴訟為尾部風險。財報顯示營收年減0.2%、營益率惡化，需密切跟蹤合併進展。",
+          "score": 0,
+          "linked_warnings_used": [
+            "營收年減 -0.2%，動能轉弱",
+            "營益率年減 -4.1pt，營運費用控制需注意"
+          ]
+        },
+        "ASTS": {
+          "headlines": [
+            {
+              "title": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rises-5-ast-175426818.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T17:54:26Z",
+              "summary": "ASTS漲4%，太空通訊股延續一週漲勢，Rocket Lab同步上漲5%",
+              "sentiment": "+"
+            },
+            {
+              "title": "AST SpaceMobile Soars 25% in a Week, but Two Analysts Just Cut Their Targets to $30 - TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWh0SlJBN1BqVW1kYm9KZ1BHUk5iaTBuZEFINzduWTJ5WDcwUlFpRGo4dzYtdFJ0dVRON3lkYWptbEdZdTR6anZaZ1RtdUVUbjJyNG5VbGhwWTB6T2pTVTRSYWJndWw5UmtjdXN2NXRqcVlsUkJIRTEzcFV3ajk3N1EzbW91S0NGZk92Z2NibHdYUE13S0g3WFJwSzh6WHEzZG1ldE9jOVJPZw?oc=5",
+              "publisher": "TIKR.com",
+              "ts": "2026-12-03T10:30:00Z",
+              "summary": "ASTS一週暴漲25%，但兩位分析師已下調目標價至30美元，提示過熱風險",
+              "sentiment": "0"
+            },
+            {
+              "title": "Nebius (NASDAQ:NBIS) Climbs 13% as AI Cloud Partner Program Brings in CDW and World Wide Technology - kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR1lFMG9EXzluaGk0djVjVVZTbWlhYzJ0Yll6S3EzUlJTbUhwOVdfSXJXMEV2SlFHal9CU2ctdl9hV2E2UHI3Q0dsUzFoTVZwMXZkWW1MdlFxb1hPdnZfUjZma0VPa05IRVB5c2xDWjVVd0Z5LUxqLXU2ejZIWkdBQ01PY0ZtYmtBZ25hQl9mb3VQa2pZUjFMbWczNjltLTVqYW12Nk15aGYxYWNfaURYVE96blBVMEozTE5DM1kwRTZxbVBxR1JOR2NKUzcxZm1IdDNxZUEtdnV3Y2s?oc=5",
+              "publisher": "kalkine.ca",
+              "ts": "2026-12-03T19:32:00Z",
+              "summary": "ASTS漲13%，AI雲端夥伴計畫引入CDW和World Wide Technology兩大通路商",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "ASTS持續受太空通訊題材帶動，當日上漲4%，一週累漲25%；政府合約擴展及夥伴計畫強化商業化能見度。財報顯示營收年增187.1%，但毛利率年減22.4pt需留意成本控制問題，部分分析師已下調目標。",
+          "score": 1,
+          "linked_warnings_used": [
+            "毛利率年減 -22.4pt，留意成本壓力"
+          ]
+        },
+        "NBIS": {
+          "headlines": [
+            {
+              "title": "Nebius Group climbs 11%, renewing its recent rebound (NBIS:NASDAQ) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1J5R3ZFbnBhTUt4X055X3FvUmlaTGhHWHRwbUN2RUlLUWpQRXN1b0h2dmJhMkFVZlRnOHhEZndTN3BJMXIwckRJVmE3Sy1Ma3BFOXF2NnNfR2Z5SkJTUnBaZzVZLXdaTDVCZzFpdjFfdWg5MnQ0QkcwaWZEQmNJcVpNN3RiRG5HNVU1bWp6eklWZw?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T20:15:05Z",
+              "summary": "NBIS大漲11%，近期反彈動能持續強化",
+              "sentiment": "+"
+            },
+            {
+              "title": "Nebius (NASDAQ:NBIS) Stock: 13% Climb as AI Cloud Partner Network Welcomes CDW and World Wide Technology - Kalkine",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWFhWMF9ISHN0UnBfUGNuMmhjcHBGeFdJWkhYV0VGSmFTdVVPbDhfNlVib2tkZU5GUHJ0akFDelBJWDVxOXhibjh5SzJwSUJ2bEJybzdmYkt1SjFRVGpGaEhEMXM4LW1lb0pZUjJwVmRYc2hOUjlfUjZDbjVjLTF5V05JWEtwSGs4RDQ4YUtoZlFsWHlrVFh1amlNSm9UVG14UGtOUV9ReGkzdWJLU0pFVWptbE9jdzhqdU9LRWNBYWUxWlJ2QVIxaFhkcjZuTzNZOGdrMHRPSUEzMEVGT0FrYW4xWjU3dw?oc=5",
+              "publisher": "Kalkine",
+              "ts": "2026-12-03T19:21:00Z",
+              "summary": "NBIS漲13%，AI雲端夥伴網絡新增CDW與World Wide Technology",
+              "sentiment": "+"
+            },
+            {
+              "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-surges-10-coreweave-gains-165706956.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T16:57:06Z",
+              "summary": "分析師Dylan Patel稱NBIS已「挖到金礦」，與CoreWeave並列Neocloud領先者",
+              "sentiment": "+"
+            },
+            {
+              "title": "Rosenblatt Securities Maintains NEBIUS(NBIS.US) With Buy Rating, Maintains Target Price $304 - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSElBRnVyTkdoVjUxbVFCWGYyRkpDUDM1dzY0Ml9rSmQxekhvdUFtbDc1S29sS2lGbk5sZ0gwTFFaUk93eENNVk5WUHNGU0hLSEtHSXV6aS1fTXl1YnM0TXZYX2dLUUlQeGo4NzVyRGxmZjlVcTdPVUdHNVhqVm9DQTZ6YXN2LXNwVlA2YmRaX0t0MnduMU5wZGFXQy14RTlWdEhyVkxEWWZGR2JqdjN1d1J6VmFFeDRSMGdua0QzVQ?oc=5",
+              "publisher": "Moomoo",
+              "ts": "2026-12-03T13:35:26Z",
+              "summary": "Rosenblatt維持NBIS Buy評級，目標價304美元",
+              "sentiment": "+"
+            },
+            {
+              "title": "Nebius: A No-Brainer Multibagger (NASDAQ:NBIS) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MZ2xBODY5c3NIV0dWZGxHczdTWVZvLXhMWE5GOW9MdThNcmZFRF8zcnlhRXdEdFFIRDZtQlBvN1U4QU4xQnMyZmRURWwyZnhfTkRYRmw0LVJsckE2dElwOVN0czhhQjRaTDJKSkNIYWRsRFByZnhaUmRiMmw?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T16:44:55Z",
+              "summary": "Seeking Alpha深度分析：NBIS被定性為「毋庸置疑的多倍翻漲潛力股」",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "NBIS當日強勢上漲13%，AI雲端夥伴網絡擴張（CDW、World Wide Technology加入）為核心催化劑；Rosenblatt維持Buy且目標304美元，分析師背書企業訂單轉為真實客戶動能。財報顯示營收年增571.3%，成長速度驚人。",
+          "score": 2,
+          "linked_warnings_used": []
+        },
+        "MSTR": {
+          "headlines": [
+            {
+              "title": "Sandisk, Strategy Suffer Brutal November Stock Selloff",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-strategy-suffer-brutal-november-131615237.html",
+              "publisher": "GuruFocus.com",
+              "ts": "2026-12-03T13:16:15Z",
+              "summary": "11月MSTR遭遇嚴峻賣壓，策略股與SNDK同為11月跌幅最深標的之一",
+              "sentiment": "-"
+            },
+            {
+              "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023 - The Block",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejdaaWFkcndBenY2MkR5T04yWlpKMDk0aWdrVE9yeVpXVzFCNTBBWHppYVRSMjlWYVR2a0g4YjV2WVlkOHhnT0piTU4wRVJWNUYzRzJNWW03eVNvZlRVYktuVzVoaGRPM3pqazdRdzhJeGRYaDIxcmxXTmdHcFF3M25zVkl2M2ZOWXlxYXRzM0J0ZkZ0WTEySF9BNUpBQmFaLUNORTNEcU8tNTRYaFJKRnFxXzVmdHF3SThKLVR5TDFQUUVhU1J1V094aUNIaWVBdVE?oc=5",
+              "publisher": "The Block",
+              "ts": "2026-12-03T14:49:00Z",
+              "summary": "BTC跌破已實現價格，Strategy與Coinbase股價同步重挫",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "MSTR因BTC崩跌至52,000美元以下而承受嚴重連帶壓力，NSA量子加密警告引發整體加密貨幣市場恐慌性拋售；公司基本面（淨利率年增萬點以上）雖長線無虞，但短線與BTC走勢高度綁定。",
+          "score": -2,
+          "linked_warnings_used": [
+            "營收年減 -2.5%，動能轉弱"
+          ]
+        },
+        "COIN": {
+          "headlines": [
+            {
+              "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023 - The Block",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejdaaWFkcndBenY2MkR5T04yWlpKMDk0aWdrVE9yeVpXVzFCNTBBWHppYVRSMjlWYVR2a0g4YjV2WVlkOHhnT0piTU4wRVJWNUYzRzJNWW03eVNvZlRVYktuVzVoaGRPM3pqazdRdzhJeGRYaDIxcmxXTmdHcFF3M25zVkl2M2ZOWXlxYXRzM0J0ZkZ0WTEySF9BNUpBQmFaLUNORTNEcU8tNTRYaFJKRnFxXzVmdHF3SThKLVR5TDFQUUVhU1J1V094aUNIaWVBdVE?oc=5",
+              "publisher": "The Block",
+              "ts": "2026-12-03T14:49:00Z",
+              "summary": "BTC跌破已實現價格，Coinbase與Strategy股價同步大幅下跌",
+              "sentiment": "-"
+            },
+            {
+              "title": "Strategy, Coinbase Shares Plunge Amid Quantum Security Fears, Gold Surges",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-coinbase-shares-plunge-amid-160400627.html",
+              "publisher": "CryptoProwl",
+              "ts": "2026-12-03T16:04:00Z",
+              "summary": "量子安全恐慌引發Strategy、Coinbase股價暴跌，黃金同步走高",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "COIN因量子計算加密破解警告引發的BTC暴跌而重挫，NSA聯合科技巨頭發出的警告雖未直接針對比特幣，但市場恐慌拋售使加密概念股全面承壓。財報本已顯示營收年減35%，當前加密市場動盪進一步加重壓力。",
+          "score": -2,
+          "linked_warnings_used": [
+            "營收年減 -35.0%，需留意需求疲軟",
+            "毛利率年減 -7.3pt，留意成本壓力",
+            "營益率年減 -21.3pt，營運費用控制需注意"
+          ]
+        },
+        "BTC-USD": {
+          "headlines": [
+            {
+              "title": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTJwM1BqVDhpcEdnbG1lY3RkOEo5NDJPcTI4eXU2ZTJqaW15SHllUTVTMTZPTFY5VUpFTmZHa0V0cVRtdUVZR0ppZGRPeEhzQkRXVGRUQVJOQ0VGUVVYQmhaTEV1Uk9UOG02RTh0dnBudlREUS0xOEZvVTNTRXNyUVVPcnpyY3pUblRqa1VTSi16MV9tcUN6YlVsVUxGaEo4elhLeGdPMlVyRkxmVkRHQmR2d3hOWkxLTl9Tb3U4U3gtYm9xSmZUUnpCekU2MTlJWGd6Ym15aUR2Nklo?oc=5",
+              "publisher": "Yahoo Finance",
+              "ts": "2026-12-03T21:12:48Z",
+              "summary": "BTC暴跌近1.5兆美元市值，NSA與科技巨頭發出量子加密警告引爆恐慌",
+              "sentiment": "-"
+            },
+            {
+              "title": "Bitcoin Price Prediction: BTC Crashes 13% as NSA Encryption Warning Triggers Selloff - FXLeaders",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEc3NmlUOGd5SlJlNEN1UUxoeXJkVWFtNEJXNDNjMjZoQmtneHdJeTBQNTBqMHdDWERXdW11WXY0aHdSVXM3bkxaTmxfWnV3WWpvTzR4ZWdROFhDdi1jSGxjUFNwakpVZHJ5Q282V1BVanFhM2xUQV93Ykg5dmxpRU9xX2QxeGgzYUEtc0pQRlRhUlBacDAzQVE1NWliTTdqb1c4clcwODI?oc=5",
+              "publisher": "FXLeaders",
+              "ts": "2026-12-03T18:23:37Z",
+              "summary": "BTC單日崩跌13%跌破52,000美元，NSA加密警告觸發連鎖賣壓",
+              "sentiment": "-"
+            },
+            {
+              "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears - Decrypt",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZDZXVW9uQ0xzMHJqQXFRVmlmOFAyWktZcXRLZXI5eHlETkdBZXJ4QUZKa2hCc2JsUG1xYm04WjZUeDc1RWh3a2VlcVNlWEtHeHZraE10NXJjbFhLZklTbnEwTVR2d05KZjN1ZFpRTmg0Rl9CREx0VGhTV3RIcHlJTjJyNA?oc=5",
+              "publisher": "Decrypt",
+              "ts": "2026-12-03T16:58:47Z",
+              "summary": "BTC跌至兩年新低，分析師：不只是量子恐慌，還有其他基本面壓力",
+              "sentiment": "-"
+            },
+            {
+              "title": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pBejcwUmFNN3J3Sm5wQlRNQk5KTlpsblpfaXJEX19FWmgzdHJKSXJRaThCaG4xVEwwbU40LUpsU0J0Ukt2NGlFTkl3N09xdmVDaVNVSVl4QW5zRGZ1OElxSF9FSlJlYkZEcFpqRjBEUXNSQWxXWHRHNnEzQ2drcFBFY2lrNlI4SzZGMFNDUWp3amY1dGxKZF9yWndsTkpaRGpuWmpfZUQ5eGFpaVVTSzdOUFJfdHdhWUdnWFFPVTViSjU3cndJSUNpYjc?oc=5",
+              "publisher": "The Motley Fool",
+              "ts": "2026-12-03T21:30:02Z",
+              "summary": "Motley Fool：量子電腦跌破BTC12%，現在是賣出時機嗎？分析傾向過度恐慌",
+              "sentiment": "0"
+            },
+            {
+              "title": "Bitcoin ETFs finally get a deposit after 10 days of outflows",
+              "url": "https://finance.yahoo.com/video/bitcoin-etfs-finally-get-a-deposit-after-10-days-of-outflows-172620895.html",
+              "publisher": "Yahoo Finance Video",
+              "ts": "2026-12-03T17:26:20Z",
+              "summary": "BTC ETF在連續10天資金外流後首度出現淨流入",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "BTC當日因量子加密破解警告遭到血洗，跌幅逾13%、跌破52,000美元創兩年新低，全市場觸發24億美元以上清算。ETF出現首度淨流入為唯一正面訊號，但市場情緒極度脆弱，下方50,000-48,000美元為關鍵支撐。",
+          "score": -2,
+          "linked_warnings_used": []
+        },
+        "ETH": {
+          "headlines": [
+            {
+              "title": "Ethereum crash: NSA warning briefly pushes the Ethereum price below $1,500 - CryptoTicker.io",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBcEhLTFg4T3Rxd296SktPdmNzZXJ3MEc1clVJRmFCVU8teXhxUUYxU3ROQjVKNjExRHN4RTd5NlZYbjBqN2FIaEJFWW13WldnNHZTZFZyUDJWMHpJSkNraEkzWjZMRHZpYmdJeGVGQ3drdzQ?oc=5",
+              "publisher": "CryptoTicker.io",
+              "ts": "2026-12-03T16:36:21Z",
+              "summary": "ETH因NSA量子警告一度跌破1,500美元，跌至2018年以來最嚴峻熊市",
+              "sentiment": "-"
+            },
+            {
+              "title": "Ethereum Foundation Sells Over $4 Million of Ethereum as Price Retests $1500 - U.Today",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1VUSEYyMHF5UG51Ym4tRlpUUHdVU205eUJLUGdkRHRvelJuN1JheWVLNHBHRm9ZMXQ4RVVla2FCUHlfWHN3c1g4QnZvOUltTWdYNFB3SU1WSUVsdFRSa3RheXpHSFpDTWxZTENMRXVFMkIxT0hUcmJRYVllNkdMQjFiblJnUldZVlhPbUdkYjJDd2Yt0gGaAUFVX3lxTE52eDFSeWhWVkk0RmltdjVXVW1wcWtDSmZpbExmQ3FoUjlkMWF6M0dQNDV4NUU2bGY4MWU0UEZYOE1RR3VLNEpuUXlMOTkybzl4UGpQZnNmams4VG5DNkhveUx2YWJwQ0R0eVdSMGYybS10ak9aOG0zX1VTMmg3LUprVTVhUHFWWHFsbHpJcTR6UFF3cXAxMmFxRXc?oc=5",
+              "publisher": "U.Today",
+              "ts": "2026-12-03T16:05:30Z",
+              "summary": "Ethereum基金會趁機售出逾400萬美元ETH，市場解讀為負面信號",
+              "sentiment": "-"
+            },
+            {
+              "title": "Ethereum Adoption Explodes to 215 Million Holders as ETH Endures Its Worst Bear Market Since 2018 - CryptoRank",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOXFFWUk1Nk9pVHVXSlJfMVVqNWtBazJtS21ZM3FTcUtxRWdEQ0xERWhfbXVIVWw0dXVoNjA3Vl9qQ2VkRGRFSm9xOEdCN3dRY1JhbG1qSFE3WHpjeWdLWHUza2FodVhRbXd2WGdXdHpLZ3QtcFVyVE1pc1FmOEpaZHJVaUZzQ2VhaHBmN2xIQk1JT1E4M05wM0pMMTdUWm9oVl9sT2JSNWhQcDBLRnZFMS1jbzNISVkySU9BS2ZjU1V2clZjbTNSNUxsNFJHOW1u?oc=5",
+              "publisher": "CryptoRank",
+              "ts": "2026-12-03T17:02:44Z",
+              "summary": "ETH持有者已達2.15億人，採用率屢創新高，但價格仍在熊市",
+              "sentiment": "0"
+            },
+            {
+              "title": "Ethereum Price Forecast — ETH-USD ($1,614) $1,808 Upside Target on ETH/BTC Rally - TradingNEWS",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMms5a1V1V19FNEhUcmVzamM2UnVvRlAwSERwRjRmTDJIWlV3S0VIN0hXVlAtM2t1ancyWU84UmU5TzFQTnVHc2FpMTFKd1hrWlpFaTZxVm9LSXQ0cWdmUndlbDVObE55UklaMFdZR2V1aE1PbzF3UXkxdDN3cF8zN3kzdU5ycXBhMHpNVnZURVJVZWhEUnp1N0VXYmtpS2pNTFZ1dGhFVEdwOVZCQURWZWlmOTNVNGlpanc?oc=5",
+              "publisher": "TradingNEWS",
+              "ts": "2026-12-03T18:03:55Z",
+              "summary": "ETH技術分析：ETH/BTC比率回升，目標1,808美元",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "ETH在量子加密恐慌下一度跌破1,500美元，基金會同步賣出ETH引發追問；儘管用戶基礎成長至2.15億人，但價格已陷入2018年以來最嚴峻熊市格局，短線風險偏高。",
+          "score": -2,
+          "linked_warnings_used": []
+        },
+        "KTOS": {
+          "headlines": [
+            {
+              "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
+              "url": "https://finance.yahoo.com/technology/ai/articles/ondas-gains-5-unveils-palantir-175102889.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T17:51:02Z",
+              "summary": "ONDS發布由Palantir支持的AI戰場規劃平台Regna，KTOS未直接受提及但防衛AI板塊情緒正面",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "當日無直接針對KTOS的重要新聞，防衛科技板塊因AI戰場應用整體情緒偏多。財報顯示營收年增35.7%、現金流健康。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "ONDS": {
+          "headlines": [
+            {
+              "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
+              "url": "https://finance.yahoo.com/technology/ai/articles/ondas-gains-5-unveils-palantir-175102889.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T17:51:02Z",
+              "summary": "ONDS上漲5%，與Palantir合作推出AI戰場規劃平台Regna，防衛AI軟體高毛利潛力受矚目",
+              "sentiment": "+"
+            },
+            {
+              "title": "Ondas Deepens Defense AI Push With Palantir-Powered Regna AI – This Strategist Sees Bigger Opportunity In High-Margin Software Revenue",
+              "url": "https://finance.yahoo.com/technology/ai/articles/ondas-deepens-defense-ai-push-163512106.html",
+              "publisher": "Stocktwits",
+              "ts": "2026-12-03T16:35:12Z",
+              "summary": "策略師看好ONDS深化防衛AI佈局，高毛利軟體營收前景為主要亮點",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "ONDS當日上漲5%，與Palantir聯手推出AI戰場規劃平台Regna為核心催化劑；高毛利防衛軟體業務帶來估值重評空間。財報顯示營收年增1,558.6%，但毛利率年減4pt需關注成本。",
+          "score": 1,
+          "linked_warnings_used": [
+            "毛利率年減 -4.0pt，留意成本壓力"
+          ]
+        },
+        "EWY": {
+          "headlines": [
+            {
+              "title": "South Korean chip rebound: key risks and what could derail the rally",
+              "url": "https://finance.yahoo.com/technology/articles/south-korean-chip-rebound-key-045852687.html",
+              "publisher": "Investing.com",
+              "ts": "2026-12-03T04:58:52Z",
+              "summary": "南韓晶片出口創記錄630億美元，但分析師點出記憶體反彈的關鍵風險",
+              "sentiment": "0"
+            },
+            {
+              "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
+              "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?siteid=yhoof2&yptr=yahoo",
+              "publisher": "The Wall Street Journal",
+              "ts": "2026-12-03T06:15:00Z",
+              "summary": "亞股受科技股帶動上漲，但分析師提醒漲勢基礎脆弱",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "南韓晶片出口創歷史新高，KOSPI在外資連續第六個交易日買超支撐下走強；但分析師提示中國管制與NVDA走私風波的潛在衝擊，漲勢可持續性仍待觀察。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "005930.KS": {
+          "headlines": [
+            {
+              "title": "Is Samsung Electronics (KOSE:A005930) Trading At A Discount After Export Curbs?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-trading-171457827.html",
+              "publisher": "Simply Wall St.",
+              "ts": "2026-12-03T17:14:57Z",
+              "summary": "分析師問：三星在出口管制後是否以折價交易？評估潛在買入機會",
+              "sentiment": "0"
+            },
+            {
+              "title": "Samsung Electronics Stocks Rise 2.81% as KOSPI Reclaims 5,500",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html",
+              "publisher": "GuruFocus.com",
+              "ts": "2026-12-03T16:50:48Z",
+              "summary": "三星股價上漲2.81%，KOSPI重返5,500點關口",
+              "sentiment": "+"
+            },
+            {
+              "title": "Why Is Samsung's NAND Revenue Surging? AI Servers Explain It",
+              "url": "https://finance.yahoo.com/technology/ai/articles/why-samsungs-nand-revenue-surging-055829180.html",
+              "publisher": "BeInCrypto",
+              "ts": "2026-12-03T05:58:29Z",
+              "summary": "分析師解析三星NAND營收激增的核心驅動力：AI伺服器需求爆發",
+              "sentiment": "+"
+            },
+            {
+              "title": "What Does Samsung Electronics (KOSE:A005930) Face After The ITC Import Ban Order? - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc0RSdGtXNTRFMG1FYzFxS01fZzVYcG1fanRPX19HajNIS2NzMDl3YlhhY3BUcWVQajI2ZVpNTml1Q1NMZE5tM01YVWUzRFExWWlvMmJYX3M1eTA5R0xIVDB1aDlUNkU0QkJHaUJ2dGRtWlpjR284dnFhUnlmM1NKbHR0ZlhJaVNydDg4b3pjWjEyQzRMaENoUU1MWExHU3g2ZHgtdkQwbTZjRHUwMDRLRS1acnFqTmdTd2s3RDlBX21EQWFva3plX0pIMEFMOEtlRzRva1JuZWdlUdIB3wFBVV95cUxNWHdjMFBrOE5pRDhmQTZ2SW9TdzhVSjdGVktMN2I5bUVDQ3FJeGo1YUhtODNvOXpGNUhJdVZDMWZLa1JLMVF6Y1pJb1ZnY0FYZ2pZQUNESERVNjVpZS1QUy12ZWJHclpvVzdwVDVITUMwcjZkNUJwNEMwclVZZWdqQmRKTG9lWUZRN1d6N1I4Tl9UMFo4aHYyLU9Va3JqcDExUGNNejlEYTFCZ0YweUF6NENGYWRUTXZTQXpwZVEzVURQZ2FkUDFxX0tWQUVkNTZNUTNaNEZIY2xqNEhkcEo0?oc=5",
+              "publisher": "Simply Wall St",
+              "ts": "2026-12-03T09:14:13Z",
+              "summary": "三星面臨ITC進口禁令訂單，法律風險需持續關注",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "三星當日上漲2.81%，受益於KOSPI外資回流與AI伺服器NAND需求確認；但ITC進口禁令訂單與出口管制風險持續構成壓力。財報顯示營收年增126.9%、毛利率年增30.4pt，基本面強健。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "000660.KS": {
+          "headlines": [
+            {
+              "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-201129552.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T20:11:29Z",
+              "summary": "Jim Cramer看好MU勝過SK海力士，但SK海力士同日仍漲5%",
+              "sentiment": "0"
+            },
+            {
+              "title": "SK hynix Soars 8% as IDC Sees Memory Shortage Through 2027, Goldman Upgrades Micron",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-8-idc-164402096.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T16:44:02Z",
+              "summary": "SK海力士大漲8%，IDC預測記憶體供應短缺延伸至2027年，高盛升評MU帶動族群",
+              "sentiment": "+"
+            },
+            {
+              "title": "China’s Tech Giants Are Shifting Nvidia Budgets to Local Chips. SK Hynix Has a Problem",
+              "url": "https://finance.yahoo.com/technology/articles/china-tech-giants-shifting-nvidia-115027401.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T11:50:27Z",
+              "summary": "分析師警告：中國科技巨頭正將NVDA預算轉向本土晶片，SK海力士需求前景有風險",
+              "sentiment": "-"
+            },
+            {
+              "title": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory “a Strategic Asset”",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/micron-soars-20-week-sk-133547314.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T13:35:47Z",
+              "summary": "Tesla放棄AI4.5新晶片計畫，或減少對記憶體廠的潛在訂單",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "SK海力士今日強漲8%，高盛升評MU帶動HBM族群、IDC確認供給緊俏至2027年；但中國客戶轉向本土晶片的潛在訂單流失風險為中期隱憂。財報顯示營收年增327.9%、毛利率年增28.3pt，基本面持續強勁。",
+          "score": 1,
+          "linked_warnings_used": [
+            "淨利率 37.8%，年減 -13.7pt"
+          ]
+        },
+        "MRVL": {
+          "headlines": [
+            {
+              "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-rises-5-chip-stocks-211207472.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T21:12:07Z",
+              "summary": "MRVL漲5%但市場對其以80億美元收購Lumentum的估算仍存疑",
+              "sentiment": "0"
+            },
+            {
+              "title": "Marvell ‘s  22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-22-month-long-down-174552539.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T17:45:52Z",
+              "summary": "摩根士丹利仍看好MRVL未來125%漲幅，即使月跌22%且Lumentum全股票收購遭質疑",
+              "sentiment": "+"
+            },
+            {
+              "title": "Marvell’s $80 Billion Target Already “Assumes a Significant Moderation” in Hyperscaler Capex. Time to Buy?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-80-billion-target-already-175507885.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T17:55:07Z",
+              "summary": "分析師指MRVL800億美元目標已假設超大型雲端資本支出大幅放緩，建議逢低買進",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "MRVL當日隨板塊回升5%，但Lumentum全股票收購案的合理性持續受到市場質疑；摩根士丹利力排眾議維持125%潛在漲幅目標。財報顯示營收年增36.5%、毛利率改善，AI連結晶片需求前景仍強。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "CIEN": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "AAPL": {
+          "headlines": [
+            {
+              "title": "Apple's new iPhone Duo is already showing cracking signs",
+              "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html",
+              "publisher": "Yahoo Finance Video",
+              "ts": "2026-12-03T15:07:05Z",
+              "summary": "iPhone Duo早期銷量表現出現裂縫跡象，分析師提示競爭壓力",
+              "sentiment": "-"
+            },
+            {
+              "title": "Apple’s Global Smartphone Revenue Share Rises To 50% In Q3 Even As iPhone Shipments Fall, Reports Counterpoint Research",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/apple-global-smartphone-revenue-share-135530928.html",
+              "publisher": "Stocktwits",
+              "ts": "2026-12-03T13:55:30Z",
+              "summary": "蘋果Q3全球智慧型手機營收份額升至50%，即使出貨量下滑",
+              "sentiment": "+"
+            },
+            {
+              "title": "Alan Dye Explains Why He Left Apple for Meta After Nearly 20 Years - The Mac Observer",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcERQdW40WUtkWlVZZDBZZVBNRVg2UE4yUlU3M20xdlczdTdtMmMtUFBaMTFsMDVfVGlTaTNPWnlCakVfYnlKcXVRWUtYRXk3ZHhfSUxIM2ZsakpPeTFXSEl0LWRUcDRxczdjWEs2Q0VqeVRFWk5mb05mdzFrOUNlZWxCc0ktTDJzdDhMaHl5elhfa1NKd3czWWp3emFOY1R2elE?oc=5",
+              "publisher": "The Mac Observer",
+              "ts": "2026-12-03T20:01:12Z",
+              "summary": "蘋果前設計副總裁Alan Dye離開任職近20年的蘋果轉投Meta",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "蘋果整體消息偏中性：全球智慧手機營收份額達50%為正面數據，但iPhone Duo早期銷量出現疲態、核心設計人才外流至Meta為潛在隱憂。財報顯示營收年增11.7%，成長動能偏溫和。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "CRWD": {
+          "headlines": [
+            {
+              "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+              "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+              "publisher": "Reuters",
+              "ts": "2026-12-03T21:38:17Z",
+              "summary": "NSA與大型科技公司發出AI威脅加密警告，資安需求升溫有利CRWD等防禦性標的",
+              "sentiment": "+"
+            },
+            {
+              "title": "⚡Flash Heard: Encryption Worries Drive a Rally for Defenders",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
+              "publisher": "The Wall Street Journal",
+              "ts": "2026-12-03T18:15:08Z",
+              "summary": "WSJ：加密破解憂慮引發防禦性資安股走強",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "NSA發出AI量子加密威脅警告間接利好資安板塊，CRWD作為端點安全龍頭有望受惠於企業加速量子後加密升級需求。財報顯示營收年增25.8%、現金流健康，基本面穩固。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "NET": {
+          "headlines": [
+            {
+              "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+              "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+              "publisher": "Reuters",
+              "ts": "2026-12-03T21:38:17Z",
+              "summary": "NSA量子加密警告帶動網路安全需求升溫，零信任架構受益",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "NSA量子後加密警告對零信任網路安全提供者NET構成間接利多；財報顯示營收年增39.2%但淨利率仍為負（-4.4%），成長雖快但盈利仍待改善。",
+          "score": 1,
+          "linked_warnings_used": [
+            "毛利率年減 -2.8pt，留意成本壓力",
+            "淨利率 -4.4%，年減 -4.1pt"
+          ]
+        },
+        "INTC": {
+          "headlines": [
+            {
+              "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+              "url": "https://finance.yahoo.com/technology/articles/amd-rises-6-intel-advances-160559925.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T16:05:59Z",
+              "summary": "Intel股價當日上漲4%，受惠NVDA聽證資金輪動至其他晶片股",
+              "sentiment": "+"
+            },
+            {
+              "title": "Why AMD and Intel stocks are rising today? - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXNvSWJUdTVPam52WHRWRWRGWGJuQnpxM1J4Z3liOHRSaHpManpNUjZMdjd4VVc1SkFGV01SZ2hReExqdzVvdXBLdHdUOGQzR0p4RFl3UHQzWXpMQ2prVjkySFo2OWRVdFc4VF9vU2JZWnBZbW9nOGcxb002c3MxcG54eUFMTWs3SVdBd09LeU4yUHBhbzk1ODc1RmpveXc?oc=5",
+              "publisher": "TradingView",
+              "ts": "2026-12-03T17:43:32Z",
+              "summary": "分析師解析AMD與Intel今日同步走強的原因：NVDA承壓帶動資金輪動",
+              "sentiment": "+"
+            },
+            {
+              "title": "Microsoft DirectX 12 Update Turbocharges AI Graphics For AMD, Intel And NVIDIA - HotHardware",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Zm11QXo2NF91VnlEcW55MkxmVkpROTYxT1FDa05xWVAxUDRQaTFMMDlKeVpRS0Y0bGJRNERhRnFhZ2lZUEQ4ZWx5S3EweTVhN1VWUjVFcGFUdkZTMWhBVTdabWRyWFZ6MEc2Sm9yTXBsS2djb2s3WlVwVnFDRGM?oc=5",
+              "publisher": "HotHardware",
+              "ts": "2026-12-03T18:50:00Z",
+              "summary": "微軟DirectX 12更新為AMD、Intel與NVDA加速AI繪圖運算",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "Intel當日受益於NVDA聽證導致的資金輪動而上漲4%；DirectX 12 AI圖形加速更新為短線正面催化劑。財報顯示營收年增20.9%、現金流改善，但淨利率年減9.7pt為結構性隱憂。",
+          "score": 1,
+          "linked_warnings_used": [
+            "淨利率 20.1%，年減 -9.7pt"
+          ]
+        },
+        "ARM": {
+          "headlines": [
+            {
+              "title": "SA analyst upgrades/downgrades: MSFT, SNDK, ARM, HPE (HPE:NYSE) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHVjNlBpU0d5VHl5QVkyM1ZlYUZWV2dtVTJ6V01vRXFDTWo4WkMxQm02YXFwMEpUcmdrNXpxZjhYQTUzV0Q2amU3cFUzYXZid19sSzVfd0JOdXItR093LXZTMzFWaGh0VnNjZzFxT0ZFOU90cTdhOHE2dXlLVkEyT0pTcFdoRjgwQVk3NXRn?oc=5",
+              "publisher": "Seeking Alpha",
+              "ts": "2026-12-03T16:01:47Z",
+              "summary": "SA分析師對ARM進行評級調整",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "當日ARM無重要獨立新聞，僅有評級調整消息，詳情未明。財報顯示營收年增27.1%但淨利率年減12pt，需關注授權收入結構。",
+          "score": 0,
+          "linked_warnings_used": [
+            "淨利率 9.0%，年減 -12.0pt"
+          ]
+        },
+        "DELL": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "QCOM": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": [
+            "營收年減 -8.4%，動能轉弱",
+            "毛利率年減 -4.6pt，留意成本壓力"
+          ]
+        },
+        "GLW": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。AI光纖需求背景仍正面，但無直接新催化劑。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "SMR": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "BE": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "POET": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞，但AI光通訊板塊整體走強對POET有間接正面效果。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "SPCX": {
+          "headlines": [
+            {
+              "title": "Prime Delivery: Amazon Orders 120 More Launches From Blue Origin",
+              "url": "https://www.barrons.com/articles/amazon-blue-origin-leo-satellite-launch-deal-1f9a10fe?siteid=yhoof2&yptr=yahoo",
+              "publisher": "Barrons.com",
+              "ts": "2026-12-03T14:55:00Z",
+              "summary": "Amazon向Blue Origin再增訂120次發射服務，太空商業化需求旺盛",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "Amazon大規模增訂Blue Origin發射服務凸顯太空商業化加速，對太空ETF SPCX組合內標的形成正面背景。SpaceX-Tesla合併傳聞也為相關太空類股注入題材。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "SLV": {
+          "headlines": [
+            {
+              "title": "Gold, silver rally as Bitcoin crash triggers $1.5B in liquidations",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/gold-silver-rally-bitcoin-crash-174458221.html",
+              "publisher": "TheStreet",
+              "ts": "2026-12-03T17:44:58Z",
+              "summary": "BTC暴跌引發13億美元清算，黃金與白銀同步走強作為避險資產",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "加密貨幣市場量子恐慌性崩盤帶動避險資金流入貴金屬，白銀跟隨黃金走強，為SLV提供正面催化劑。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "BMNR": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "CRCL": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "SHAZ": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "2330.TW": {
+          "headlines": [
+            {
+              "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html",
+              "publisher": "GuruFocus.com",
+              "ts": "2026-12-03T11:21:50Z",
+              "summary": "中國出口管制與NVDA受審醜聞拖累TSMC股價當日下跌2.62%",
+              "sentiment": "-"
+            },
+            {
+              "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
+              "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
+              "publisher": "The Wall Street Journal",
+              "ts": "2026-12-03T18:55:51Z",
+              "summary": "川普擬出席TSM美國廠動土典禮，強化台美晶片合作形象",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "2330.TW（台積電台股）跟隨TSM走勢，受NVDA走私風波及中國管制憂慮短線承壓；川普出席美國廠動土為中期政策正面訊號。財報基本面強健（營收年增50.9%）。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "2327.TW": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "2492.TW": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "8299.TWO": {
+          "headlines": [
+            {
+              "title": "Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climbs 5%",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-applied-optoelectronics-rise-6-174958191.html",
+              "publisher": "24/7 Wall St.",
+              "ts": "2026-12-03T17:49:58Z",
+              "summary": "AI光通訊板塊全面走強，COHR/LITE/AAOI等漲5-6%，台灣光通訊供應鏈受惠",
+              "sentiment": "+"
+            }
+          ],
+          "theme_summary": "AI光通訊板塊因STMicro光子新創收購案強勢反彈，台灣光通訊相關供應鏈8299.TWO受惠於同業題材擴散。財報顯示營收年增374.6%、淨利率35.5%，基本面極為亮眼。",
+          "score": 1,
+          "linked_warnings_used": []
+        },
+        "SOXX": {
+          "headlines": [
+            {
+              "title": "Top Semiconductor ETFs to Buy Before 2026 Ends",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/top-semiconductor-etfs-buy-2026-115300585.html",
+              "publisher": "Zacks",
+              "ts": "2026-12-03T11:53:00Z",
+              "summary": "Zacks推薦2026年底前應配置的頂級半導體ETF，SOXX在列",
+              "sentiment": "+"
+            },
+            {
+              "title": "ETF diversification and hedging strategies to offset chip sector concentration",
+              "url": "https://finance.yahoo.com/markets/options/articles/etf-diversification-hedging-strategies-offset-210807461.html",
+              "publisher": "Investing.com",
+              "ts": "2026-12-03T21:08:07Z",
+              "summary": "分析師提示半導體ETF集中度風險，建議搭配對沖策略",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "SOXX整體半導體板塊今日分化：NVDA承壓拖累，AMD/MU/SNDK強勢上漲；整體ETF表現偏平，需關注NVDA聽證後持續的監管風險對板塊權重的影響。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "QQQ": {
+          "headlines": [
+            {
+              "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+              "publisher": "Reuters",
+              "ts": "2026-12-03T21:14:10Z",
+              "summary": "華爾街收盤漲跌互見，NVDA參議院聽證後科技股情緒分化",
+              "sentiment": "0"
+            }
+          ],
+          "theme_summary": "整體科技大盤（QQQ）因晶片股資金輪動、加密崩跌、及NVDA監管風險等多重因素，表現漲跌互見，無明確單一方向。",
+          "score": 0,
+          "linked_warnings_used": []
+        },
+        "SKHY": {
+          "headlines": [
+            {
+              "title": "SK hynix Soars 8% as IDC Sees Memory Shortage Through 2027, Goldman Upgrades Micron",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-8-idc-164402096.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T16:44:02Z",
+              "summary": "SK海力士大漲8%，IDC確認記憶體供給短缺至2027年，HBM需求能見度高",
+              "sentiment": "+"
+            },
+            {
+              "title": "China’s Tech Giants Are Shifting Nvidia Budgets to Local Chips. SK Hynix Has a Problem",
+              "url": "https://finance.yahoo.com/technology/articles/china-tech-giants-shifting-nvidia-115027401.html",
+              "publisher": "TIKR",
+              "ts": "2026-12-03T11:50:27Z",
+              "summary": "中國科技巨頭轉向本土晶片，SK海力士面臨潛在訂單流失風險",
+              "sentiment": "-"
+            }
+          ],
+          "theme_summary": "SKHY（SK海力士ADR）當日強漲8%，高盛MU升評帶動HBM族群、IDC預測供給緊俏為主要驅動力；中國客戶轉向本土晶片為中期需密切追蹤的結構性風險。",
+          "score": 1,
+          "linked_warnings_used": [
+            "淨利率 37.8%，年減 -13.7pt"
+          ]
+        },
+        "2327.HK": {
+          "headlines": [],
+          "theme_summary": "當日無重要新聞（詳見2327.TW）。",
+          "score": 0,
+          "linked_warnings_used": []
+        }
+      }
+    },
     "2026-12-03": {
       "generated": "2026-12-02T18:09:55Z",
       "based_on_news_generated": "2026-12-02T18:04:48Z",
@@ -7861,1175 +9404,6 @@
           "headlines": [],
           "theme_summary": "當日無重要新聞。財報顯示營收年增374.6%、淨利率35.5%，為台灣OTC市場中業績最突出標的之一，受AI供應鏈需求持續帶動。",
           "score": 0,
-          "linked_warnings_used": []
-        }
-      }
-    },
-    "2026-11-27": {
-      "generated": "2026-11-27T04:58:46Z",
-      "based_on_news_generated": "2026-11-27T04:54:27Z",
-      "model": "claude-sonnet-4-6",
-      "usage": {
-        "input_tokens": 21909,
-        "output_tokens": 13218,
-        "cache_read_input_tokens": 0,
-        "cache_creation_input_tokens": 7056
-      },
-      "session_label": "昨夜 NY 盤後 + 今日亞股盤前",
-      "global_themes": [
-        "AI晶片股全面修正：NVDA暫停東南亞高階晶片出貨、S&P信用評等示警，半導體板塊承壓，台股跌幅達4.8%",
-        "記憶體供應鏈雙重打擊：TrendForce下調2027年記憶體預測，同時傳出三星與SK海力士採用中國YMTC技術，引發地緣政治疑慮",
-        "加密貨幣市場承壓：BTC於6萬美元關鍵支撐徘徊，大鯨鱼出售15萬枚BTC，ETH跌破1700美元，市場情緒偏空"
-      ],
-      "cross_holdings_signals": [
-        {
-          "theme": "NVDA暫停東南亞晶片出貨 + S&P信評示警",
-          "tickers": [
-            "NVDA",
-            "AMD",
-            "AVGO",
-            "TSM",
-            "SOXX"
-          ],
-          "severity": "high",
-          "direction": "-",
-          "note": "NVDA確認暫停對東南亞高階晶片出貨，S&P同步發出信用評等審查警告，引發市場對AI晶片出口管制升級的擔憂，整體半導體板塊受波及。"
-        },
-        {
-          "theme": "TrendForce下調2027記憶體預測 + 三星/海力士採用YMTC技術",
-          "tickers": [
-            "MU",
-            "SNDK",
-            "WDC",
-            "STX",
-            "000660.KS",
-            "005930.KS"
-          ],
-          "severity": "high",
-          "direction": "-",
-          "note": "TrendForce下調2027年記憶體需求預測導致MU單日跌4.5%，另據日經報導三星與SK海力士採用中國YMTC技術，地緣政治風險升溫，記憶體/儲存類股全線承壓。"
-        },
-        {
-          "theme": "AI光通訊/光學股強勢：Morgan Stanley點名推薦",
-          "tickers": [
-            "AAOI",
-            "COHR",
-            "LITE"
-          ],
-          "severity": "medium",
-          "direction": "+",
-          "note": "Morgan Stanley發布2027年最佳網絡與光通訊股票清單，AAOI、COHR、LITE均受關注；COHR董事三個交易日內累計買進5000萬美元自家股票，顯示強烈信心。"
-        },
-        {
-          "theme": "AI算力基礎設施股估值爭議",
-          "tickers": [
-            "NVDA",
-            "ORCL",
-            "NBIS",
-            "PLTR"
-          ],
-          "severity": "medium",
-          "direction": "-",
-          "note": "ORCL股價跌至52週低點，銀行試圖折價出售其數據中心貸款，信用違約互換創新高；NBIS與CoreWeave等新雲業者亦受Neocloud債務疑慮拖累。"
-        },
-        {
-          "theme": "BTC與加密相關股同步修正",
-          "tickers": [
-            "BTC-USD",
-            "ETH",
-            "MSTR",
-            "COIN"
-          ],
-          "severity": "medium",
-          "direction": "-",
-          "note": "BTC在6萬美元關鍵支撐整理，大鯨魚持續賣出加重壓力；ETH跌破1700美元，對MSTR持倉價值及COIN交易量均構成負面影響。"
-        }
-      ],
-      "by_symbol": {
-        "NVDA": {
-          "headlines": [
-            {
-              "title": "Nvidia hits pause on chip shipments to Southeast Asia - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnplaktWQjBPaDF6ajJQbW1QM3BGQWNBcXBCZzNtYXpNaFh6ZkxSanhMZ0JLQU9FU01Xb1BnRFFWMjNfN1R3SWtwVVV2OXJ2MlVfeUIzc2pWa3lnSk9fWE9nVjlfY2M3YlFmS21NdnNyTE9mbURLcEFfM0swVGNSLWp5WmpDdzlzWHNsSUYtbElsQlloX01Jbw?oc=5",
-              "publisher": "Yahoo Finance",
-              "ts": "2026-11-26T20:03:54Z",
-              "summary": "NVDA確認暫停對東南亞地區高階晶片出貨，出口管制風險實質化",
-              "sentiment": "-"
-            },
-            {
-              "title": "Trump says Huang is excited about his 'second term' at Nvidia (NVDA:NASDAQ) - Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSkZtTnozZk54bWk3aGktOHJicl9GVm1JcF85X21kNVVNOHVIcUJHc0I4X1hqTGR6MlBYR0NUVUkzZTBfdEtkc2dRY3BpTHIxY2plZ1pzQTg5NEZJcUtOazEtUzFlaG5rUV9FdjhUZXJtSjNPbDlWOEJwS1hKUjIyR1QwcllKM1hiRFE2M3N1Ry1rRjhuazg2UFc1alNHdw?oc=5",
-              "publisher": "Seeking Alpha",
-              "ts": "2026-11-27T04:32:25Z",
-              "summary": "川普稱黃仁勳對其「第二任期」在NVDA感到興奮，市場解讀為公司治理疑慮",
-              "sentiment": "0"
-            },
-            {
-              "title": "Nvidia faces credit rating review as S&P flags governance concerns - Proactive financial news",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRl8zc3QtLUxQX2lUanpERERoWWI4aDVDSXpud2tOYk1sWmpoNUV1X0VTcURCcTlKZGRKYnBaRlNWVmFpdzhrSDZDcld6bjB1VFZST0wwRUhyN19BQlFiWGd3bEljd19RbEZWenBLS1d1Y21mY1RfOEVLd2N3akJUNTBPMzZTcm14aEV4dmZRREN1QTRLMFc3ci1nY2Z6NGFHTTMyX19uLVdKM3QyMmNHV0pLTGhndXlidFplQlpFYjRSa2RsdjNaRTFSdWFWWTUzT1ZJ?oc=5",
-              "publisher": "Proactive financial news",
-              "ts": "2026-11-26T17:16:00Z",
-              "summary": "S&P發出信用評等審查警告，指出治理疑慮，為潛在利空",
-              "sentiment": "-"
-            },
-            {
-              "title": "Nvidia (NVDA) Stock Fair Value Falls After Analysts Reassess Leadership And Regulatory Risks",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-fair-value-042301514.html",
-              "publisher": "Simply Wall St.",
-              "ts": "2026-11-27T04:23:01Z",
-              "summary": "分析師重新評估領導層與監管風險後下調NVDA公允價值",
-              "sentiment": "-"
-            },
-            {
-              "title": "Billionaire John Overdeck's former fund, Two Sigma Raised Its Nvidia Stake 67% to $2.39 Billion - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQzA4enRJcF9CZmtJOFVNNi1ONk10ZWxMRVZ2SFNVWW5lSWpBY1o3RUk1aUlRdFljRjUyc1JaMGlmOXVaYWc2N1RXaFBfdUhWbF9HU2p5LVFvblJwVU5VeVdzRmFTTHFQTGpOTy1PSEVJdDRYY2F2RU9CdkZpT2JkS1Y5TVRqUWdyS1l3d0hxMmNBZGViUnpFdklQV0ZaeU5FTTFaUmlheU8zV1RDMTVaM3V3WnYtOUVRTnlrQ2JWdXJXOFNqOThwcjRHVjZHWFBB?oc=5",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T18:05:00Z",
-              "summary": "Two Sigma大幅加碼NVDA持倉67%至23.9億美元，顯示機構長線信心",
-              "sentiment": "+"
-            },
-            {
-              "title": "Nvidia Is Down 35% From Its All-Time High, Tied for Its Biggest Drop Since the AI Boom Began. Is It a Buy?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-35-time-high-032002712.html",
-              "publisher": "Motley Fool",
-              "ts": "2026-11-27T03:20:02Z",
-              "summary": "NVDA從高點下跌35%，創AI熱潮以來最大跌幅之一，市場討論是否進場",
-              "sentiment": "0"
-            },
-            {
-              "title": "NVIDIA (NVDA) Could Be 47% Undervalued On Its AI Infrastructure Narrative - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbVB3dGtKVDljd0NPWlpkNWJ3TGVGcHdzS2pJcTF0aDdhM2pyaS1aRGlwNGFDdERRTGRBMGlQckR5MlRWS0Zyc2tJNnNmWXZEREpkOUZJcjBhZ2VBUGpTSHFZSEFLQ05ud0ozV3AwUnhzUkMyTmc2SmlHT3lRcVBiZ3pFZlpDY05ZWmxSUnhTX0pIUEg4V25UQ004bnQxZDFpTDY1YS1TcnpnTzVpbkRBV09KR1R1cEpOUFU4MjBVZno0OW03VGlTc3NNQdIB0AFBVV95cUxQcUxPd0gwc3JRa2NvS3ZWRVhyTng1QTVyRU95NUROdEgzYzBLNFkxUWVQdXNmd1JTSU9VT29Lb3JZQkstckw2MXQ1MjdLMTZzNkQtZk0zdjdabmZnVFlDUlNYdVloenp6eXJ1clg1S1l3VngybTZienVRZHViRlVSdzFrR0ttUWdxcGVVbzZzVUM3MFlORkwzZVV5TmNiTV9rM2tPTnd0R21wUG5HYndKakxoS0Z2a210aUlCVWtiUldXWTIxa0I4M2VVamRzNHIw?oc=5",
-              "publisher": "Simply Wall St",
-              "ts": "2026-11-27T03:16:40Z",
-              "summary": "部分分析師認為NVDA可能低估47%，AI基礎設施敘事仍具支撐",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "NVDA本周面臨多重壓力：確認暫停東南亞高階晶片出貨、S&P啟動信用評等審查、分析師下調公允價值，股價從高點累計下跌逾35%。短線賣壓沉重，但Two Sigma大幅加碼及「低估47%」論點提供一定支撐；出口管制風險實質化是當前最關鍵的負面催化劑。財報顯示營收年增105.9%、淨利率62%基本面依然強勁，但監管與治理不確定性短期難以消化。",
-          "score": -2,
-          "linked_warnings_used": []
-        },
-        "AMD": {
-          "headlines": [
-            {
-              "title": "AMD Stocks Slip 1.75% After Filing Registers 337 Million Shares for Resale",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-slip-1-75-182928246.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T18:29:28Z",
-              "summary": "AMD申報3.37億股供轉售，股價下跌1.75%，潛在供給壓力出現",
-              "sentiment": "-"
-            },
-            {
-              "title": "AMD Shares Down 37% From Record High as Analysts Split on $625-$700 Targets - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZd1kxcnEzZDNtQ2U3VTcxRWpWdUZxSjJoWVBqcWV5X2hXc2p3el9oQVVDNnhHZTdVWHFxdWJQSmttcW1UMGZiNno3ZHpkMEM2ZlZSQlVTSXNjcTdpQzlLYnB3aXhQMkx4Q2dSWGtJSks3SVNCQ0E?oc=5",
-              "publisher": "BigGo Finance",
-              "ts": "2026-11-26T16:05:00Z",
-              "summary": "AMD股價從歷史高點下跌37%，分析師目標價在625至700美元之間分歧",
-              "sentiment": "-"
-            },
-            {
-              "title": "Dr. Lisa Su, Chair And CEO of AMD, To Keynote CES 2026 - Roastbrief US",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUI5dmQwZ3hfaGxUalVPcmF2Q2k0aU5rMGNERlFiTHZ5MTVucjh5RkQ4YS1Ta1NVTEdNQU5oVUZCSnZEaGV3Y0xKS1pXZkNoN05BRGdIcXRmT1Fvc1d5Wmt5eC1pQWJCaU5HZ3drMXZtN0NpWmhRYzNUTW14LVd4djh3?oc=5",
-              "publisher": "Roastbrief US",
-              "ts": "2026-11-26T19:14:49Z",
-              "summary": "AMD CEO Lisa Su確認出席CES 2026主題演講，產品線動態值得關注",
-              "sentiment": "+"
-            },
-            {
-              "title": "AMD confirmed as inaugural tech partner of HKSTP AI developer community - chinadailyhk",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qUXRwWVc5S0ZuTEQ3TVlydmRrODVYZG4zTlc1MEhoRjFRMWpBZzQyQS1mVXY0ckdyT3lJYU1VaWlFVFNPenI5VmNzV20xaHRHWThCel9FUVM?oc=5",
-              "publisher": "chinadailyhk",
-              "ts": "2026-11-27T02:12:15Z",
-              "summary": "AMD確認成為香港科技園AI開發者社群首批科技合作夥伴",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "AMD短線面臨3.37億股供轉售申報帶來的拋壓，股價從高點累計跌幅達37%，市場情緒偏空。另一方面Lisa Su確認出席CES主題演講、香港科技園合作等正面消息提供些許支撐。AMD財報顯示營收年增44.7%、營益率改善，基本面穩健，但Cerebras等AI推論競爭者崛起以及大盤半導體賣壓仍是短期阻力。",
-          "score": -1,
-          "linked_warnings_used": []
-        },
-        "TSM": {
-          "headlines": [
-            {
-              "title": "TSMC (TSM) Upgraded to Strong Buy: Here's Why",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-upgraded-strong-buy-160004326.html",
-              "publisher": "Zacks",
-              "ts": "2026-11-26T16:00:04Z",
-              "summary": "Zacks將TSM升評至「強力買入」，看好AI需求長期支撐",
-              "sentiment": "+"
-            },
-            {
-              "title": "Taiwan Semiconductor Stocks Slip 1.96% as Taiwan's Market Sinks 4.8% in Chip Rout",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stocks-slip-1-190319001.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T19:03:19Z",
-              "summary": "台股單日下跌4.8%，TSM同步跌約2%，市場晶片拋售潮波及",
-              "sentiment": "-"
-            },
-            {
-              "title": "Taiwan Semiconductor Manufacturing (TSM) May Make Its $22.6 Billion Texas Plant Conditional",
-              "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-may-111054914.html",
-              "publisher": "Simply Wall St.",
-              "ts": "2026-11-26T11:10:54Z",
-              "summary": "傳TSM考慮將德州廠226億美元投資附加條件，政策不確定性上升",
-              "sentiment": "-"
-            },
-            {
-              "title": "TSMC (TSM) Is Building a Semiconductor Moat That Rivals May Struggle to Cross",
-              "url": "https://finance.yahoo.com/technology/articles/tsmc-tsm-building-semiconductor-moat-031114980.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-27T03:11:14Z",
-              "summary": "分析師指TSM正建立難以超越的半導體護城河，競爭優勢明顯",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "TSM獲Zacks升評至強力買入，長期競爭護城河獲市場認可；但短期受台股整體晶片拋售潮拖累跌近2%，且德州廠投資附加條件的傳言帶來政策不確定性。財報顯示營收年增50.9%、毛利率提升7pt，基本面無虞，預計待半導體板塊情緒穩定後可望回升。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "AVGO": {
-          "headlines": [
-            {
-              "title": "Goldman Sachs resets Broadcom's 12-month price target before earnings",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-resets-broadcoms-12-193315984.html",
-              "publisher": "TheStreet",
-              "ts": "2026-11-26T19:33:15Z",
-              "summary": "高盛在財報前重設AVGO 12個月目標價，態度審慎",
-              "sentiment": "0"
-            },
-            {
-              "title": "Why Redburn Downgraded Broadcom (AVGO) Despite Surging AI Revenue",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/why-redburn-downgraded-broadcom-avgo-035057918.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-27T03:50:57Z",
-              "summary": "Redburn下調AVGO評級，儘管AI客製晶片營收強勁，估值疑慮升高",
-              "sentiment": "-"
-            },
-            {
-              "title": "Broadcom (AVGO) Could Be the Biggest Winner From the Shift to Custom AI Chips",
-              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-could-biggest-winner-031533044.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-27T03:15:33Z",
-              "summary": "分析師認為AVGO是受益客製AI晶片趨勢最大贏家之一",
-              "sentiment": "+"
-            },
-            {
-              "title": "Broadcom (AVGO) Following Google AI Chip Order Concerns Is The Valuation Narrative Too Bullish - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeGpWLU5KSjRHN3pxcGE0bHlET01MdlNFV1ZUNmZCaDJ3T0lXNDBnbGZRSmRRX2g5aGtjTlladGRKYWszZWNkdU1uWWZNT2tWMVloRVIxd0pIRFBPVUtoRkowdExtT0ZlaExzZ0VBRzRXa3pqZHNVUnRmeDh3VmhNSkQ3bGdXUmJCYmxINXpMU3ZYNzRWOVVCdjhud1A5Z1hZMTFGYk5BdzR5X203b0ZPWmRfcTZUc3lDdTdZRGIwNDRmcndkWGFpd2RRb0Nzd9IB0wFBVV95cUxPTndsZ2lNaUVVaHBvNXJtdGhlLTJ6MkItRFQtUzN3VXgwcHI0OHh0TVMxaHhQSW1TdmttV1pWdzBneFRoei1Ib2hUWHQ1UlBPY09Xb01YRjlBVXVLcnFHNlllMGZwLUtCQU8zdl85RmFPRWk4aHRuVXRFZ1EzOUtHTmZEY04ySUptS01JWXVZVjBYc3JucThOWDYwSUlCckNuQU10VWVWOWJ1ekpxOXJ6VmtaZlZUVW11Y0RXLU4wYkVUX18tNVRURXlkVWdQekV6N3Nj?oc=5",
-              "publisher": "Simply Wall St",
-              "ts": "2026-11-26T17:10:03Z",
-              "summary": "Google AI晶片訂單疑慮持續，部分分析師質疑AVGO估值敘事過度樂觀",
-              "sentiment": "-"
-            },
-            {
-              "title": "Broadcom: The Google Scare Is Overdone - Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdUF3VUlRdS04S09Pd1UwaWlMaXdtX2gyREFGQ1MyTmNEa19tT2J6MnctTEl5ejZqdjFaMkhfdVhMVTdzSV9KTFBQVFpBZlQza05fenQzWVdCWlMzWndoOXhFci0xNUJqdmJsVUVEaU12anR1cTlLcktQWTBMVTRIY3EwTTk?oc=5",
-              "publisher": "Seeking Alpha",
-              "ts": "2026-11-26T09:37:54Z",
-              "summary": "Seeking Alpha認為Google訂單疑慮被過度渲染，AVGO基本面仍穩健",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "AVGO面臨財報前評級下調壓力，Redburn下調評級而高盛重設目標價，股價從高點下跌約36%。核心爭議在於Google AI晶片訂單是否動搖，但多家機構認為客製AI晶片趨勢長期利多AVGO。財報顯示營收年增85.5%、淨利率44.2%，現金流優異，待財報公布後估值分歧有望收斂。",
-          "score": -1,
-          "linked_warnings_used": []
-        },
-        "MU": {
-          "headlines": [
-            {
-              "title": "Micron Stocks Fall 4.53% as TrendForce Cuts 2027 Memory Forecasts",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-4-53-172600974.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T17:26:00Z",
-              "summary": "TrendForce下調2027年記憶體預測，MU單日跌4.53%",
-              "sentiment": "-"
-            },
-            {
-              "title": "Micron Stock Faces Surprising New Threat From Huawei",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-faces-surprising-threat-180348513.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T18:03:48Z",
-              "summary": "華為DRAM技術進步，對MU構成新競爭威脅",
-              "sentiment": "-"
-            },
-            {
-              "title": "Micron (MU) Has Secured $32 Billion in Customer Commitments. Here’s Why That Matters",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-secured-32-billion-031249719.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-27T03:12:49Z",
-              "summary": "MU已獲320億美元客戶承諾訂單，長期需求能見度高",
-              "sentiment": "+"
-            },
-            {
-              "title": "MU, SNDK, SKHY Jump As Nvidia Tests Kioxia Memory Fix — Analyst Presses Memory Giants For ‘Massive’ Buybacks",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-skhy-jump-nvidia-063051265.html",
-              "publisher": "Stocktwits",
-              "ts": "2026-11-26T06:30:51Z",
-              "summary": "NVDA測試Kioxia記憶體替代方案，分析師呼籲記憶體大廠進行大規模回購，MU、SNDK、SKHY反彈",
-              "sentiment": "+"
-            },
-            {
-              "title": "Why It’s Hard to Write Off Micron (MU) Even with a Memory Peak in Sight",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/why-hard-write-off-micron-210000375.html",
-              "publisher": "TipRanks",
-              "ts": "2026-11-26T21:00:00Z",
-              "summary": "分析師指即使記憶體週期見頂，MU仍難以被完全放棄，HBM需求提供支撐",
-              "sentiment": "0"
-            }
-          ],
-          "theme_summary": "MU本周承受TrendForce下調記憶體預測與華為競爭威脅雙重壓力，短線跌幅明顯；但320億美元客戶承諾訂單顯示長期需求能見度依然強勁。財報顯示MU營收年增379.3%、淨利率69.5%，基本面處於高位，當前下跌更多反映週期頂部疑慮而非需求崩潰。",
-          "score": -1,
-          "linked_warnings_used": [
-            "營收年增 +379.3%，高速成長",
-            "淨利率 69.5%，年增 +41.2pt"
-          ]
-        },
-        "COHR": {
-          "headlines": [
-            {
-              "title": "Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up?",
-              "url": "https://finance.yahoo.com/technology/articles/coherent-targets-250-million-quarterly-040735182.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-27T04:07:35Z",
-              "summary": "COHR目標每季PhotonLink銷售達2.5億美元，產能能否跟上成關鍵",
-              "sentiment": "+"
-            },
-            {
-              "title": "Coherent’s Director Has Now Bought $50 Million of COHR Stock in 3 Trading Days",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-director-now-bought-50-172222627.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T17:22:22Z",
-              "summary": "COHR董事三個交易日累計買進5000萬美元自家股票，強烈信心訊號",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "COHR出現罕見的大規模內部人買進訊號，三天內董事累計購入5000萬美元股票，對股價形成強力支撐。目標每季PhotonLink銷售2.5億美元彰顯AI光通訊需求旺盛；財報顯示營收年增49.9%，但需留意營業現金流由正轉負的潛在風險。整體偏多，但產能爬坡速度是短期觀察重點。",
-          "score": 1,
-          "linked_warnings_used": [
-            "營業現金流由正轉負，現金生成能力惡化"
-          ]
-        },
-        "AAOI": {
-          "headlines": [
-            {
-              "title": "Morgan Stanley’s 8 Best Networking & Optical Communications Stocks to Buy for 2027",
-              "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-8-best-networking-040254483.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-27T04:02:54Z",
-              "summary": "Morgan Stanley點名AAOI為2027年最佳網絡與光通訊股票之一",
-              "sentiment": "+"
-            },
-            {
-              "title": "Applied Optoelectronics (AAOI) Has the Orders. Does It Have the Parts?",
-              "url": "https://finance.yahoo.com/technology/ai/articles/applied-optoelectronics-aaoi-orders-does-144805709.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-26T14:48:05Z",
-              "summary": "AAOI訂單充足，但零組件供應鏈是否跟得上成最大風險點",
-              "sentiment": "0"
-            }
-          ],
-          "theme_summary": "AAOI獲Morgan Stanley點名推薦，列入2027年最佳光通訊股票清單，正面催化劑明確。財報顯示營收年增127.5%、營運槓桿顯著發揮，但分析師提醒零件供應鏈瓶頸可能制約出貨能力，需密切追蹤供應鏈動態。",
-          "score": 1,
-          "linked_warnings_used": [
-            "營收年增 +127.5%，高速成長",
-            "營益率年增 +15.1pt，營運槓桿發揮"
-          ]
-        },
-        "AXTI": {
-          "headlines": [
-            {
-              "title": "AI Optics Need This Wafer. Can AXT (AXTI) Keep Shipping It?",
-              "url": "https://finance.yahoo.com/technology/ai/articles/ai-optics-wafer-axt-axti-144502551.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-26T14:45:02Z",
-              "summary": "AI光學元件需要AXTI晶圓，分析師探討其能否持續穩定出貨",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "AXTI作為AI光通訊關鍵基板供應商獲得分析師關注，出貨穩定性成為核心評估重點。財報表現亮眼，營收年增162.6%、淨利率35%，現金流強勁，若能維持供應穩定性，長線前景正面。",
-          "score": 1,
-          "linked_warnings_used": [
-            "營收年增 +162.6%，高速成長",
-            "毛利率年增 +33.7pt",
-            "淨利率 35.0%，年增 +41.9pt"
-          ]
-        },
-        "STX": {
-          "headlines": [
-            {
-              "title": "Seagate Technology Got Hammered By Multiple Compression, Falling 40% in 3 Months: This Renowned Wall Street Desk Targets 185% Gains Following Earnings",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-got-hammered-multiple-174550363.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T17:45:50Z",
-              "summary": "STX過去三個月跌40%遭多重壓縮，但華爾街知名機構看185%反彈空間",
-              "sentiment": "+"
-            },
-            {
-              "title": "Why Is Seagate (STX) Down 32.3% Since Last Earnings Report?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/why-seagate-stx-down-32-153018072.html",
-              "publisher": "Zacks",
-              "ts": "2026-11-26T15:30:18Z",
-              "summary": "Zacks分析STX財報後下跌32.3%的原因，估值重設過程仍在進行",
-              "sentiment": "-"
-            },
-            {
-              "title": "122% Upside for Seagate? Citi Thinks So, and Here’s How",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/122-upside-seagate-citi-thinks-061945615.html",
-              "publisher": "TIKR",
-              "ts": "2026-11-26T06:19:45Z",
-              "summary": "Citi認為STX有122%上漲空間，目標價隱含極大折價幅度",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "STX短期仍在消化財報後估值重設壓力，6個月跌幅達46%；但多家頂級機構（Citi、華爾街知名desk）給出逾100%的反彈目標，認為當前股價已超跌。財報顯示營收年增49.8%、淨利率41.6%，基本面強勁，但市場情緒修復需要時間。",
-          "score": -1,
-          "linked_warnings_used": [
-            "營收年增 +49.8%，高速成長",
-            "淨利率 41.6%，年增 +20.6pt"
-          ]
-        },
-        "SNDK": {
-          "headlines": [
-            {
-              "title": "Sandisk Trades at Under 3x Earnings After an 8-for-1 Split and a 70% Crash. Why SNDK Stock Isn’t Doomed Despite NAND Price Warnings.",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-trades-under-3x-earnings-193003129.html",
-              "publisher": "Barchart",
-              "ts": "2026-11-26T19:30:03Z",
-              "summary": "SNDK 8合1股票分割後估值不到3倍本益比，分析師認為NAND警告已反映在股價",
-              "sentiment": "+"
-            },
-            {
-              "title": "Sandisk: The Sell Call Played Out (Rating Upgrade) - Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUZlVlZBZ0NJeDJYNHZzbUFDNF9DX2xQTG1wTTRoT3pMVkp6Qklsekg4SHowY1NqSWgzVW5nYUxVVVpBd2g1YWpvSWhWVVJYQ2ZZX1JxcF9aVTBHd3FEMUZYV3QyR0c5d0Z6aEc1OElXeDNsVzhuVXNpLTA2UTVGVWNZb1ExbnFDYTRQUzBTcw?oc=5",
-              "publisher": "Seeking Alpha",
-              "ts": "2026-11-27T01:36:16Z",
-              "summary": "Seeking Alpha更新評級上調，認為先前賣出建議已兌現，現在偏多",
-              "sentiment": "+"
-            },
-            {
-              "title": "MU, SNDK, SKHY Jump As Nvidia Tests Kioxia Memory Fix — Analyst Presses Memory Giants For ‘Massive’ Buybacks",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-skhy-jump-nvidia-063051265.html",
-              "publisher": "Stocktwits",
-              "ts": "2026-11-26T06:30:51Z",
-              "summary": "NVDA測試Kioxia記憶體替代品，SNDK同步反彈，分析師呼籲大規模回購",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "SNDK完成8合1股票分割後估值極具吸引力（不到3倍本益比），Seeking Alpha升評且NAND供應疑慮被認為已充分反映於股價。財報顯示營收年增377.9%、淨利率73.4%，財務表現優異；儘管TrendForce記憶體警告帶來行業壓力，但SNDK個股面向偏多。",
-          "score": 1,
-          "linked_warnings_used": [
-            "營收年增 +377.9%，高速成長",
-            "淨利率 73.4%，年增 +68.6pt"
-          ]
-        },
-        "WDC": {
-          "headlines": [
-            {
-              "title": "Western Digital Just Slid 21% in a Month. Can WDC Stock Hit $800 in 2027? - 24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFFsSHp6NnF5eVpBbWRJZTV6QjBTX1R3YW1IMWh3MGtYVXNWeGVWcUtITlUzbTRlOHZlaGJZck8zMGVGOGV3c2ZTRW5LQkpCYWtaMnVGRjdNMjkxZC1yd21aRHVWQnVZeld2Y3JjV3NtMVFubFZkVS0wUl9RRGh3WmNhRERfaWJIdVUtMHJaQVlHM0YwaUJvNWFzNUZYalAzMTJiQWdLTWlFeEUzMVhTX0VUdw?oc=5",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T17:04:00Z",
-              "summary": "WDC單月跌21%，分析師預測財報重新評級後有230%反彈空間",
-              "sentiment": "+"
-            },
-            {
-              "title": "Western Digital Plummets 20% Over a Month: This Wall Street Team Now Predicts 230% Gains After Earnings Re-Rating",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-plummets-20-over-154535354.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T15:45:35Z",
-              "summary": "華爾街團隊看好WDC盈餘重評後大幅回升，列為超跌買進標的",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "WDC近期遭到市場大幅拋售，單月跌幅達21%；但多家分析師認為超跌嚴重，財報重新評級後潛在漲幅達230%。財報顯示營收年增55.5%、毛利率年增14.3pt，基本面支撐明確，當前下跌主因為行業情緒，而非公司基本面惡化。",
-          "score": 0,
-          "linked_warnings_used": [
-            "營收年增 +55.5%，高速成長"
-          ]
-        },
-        "LITE": {
-          "headlines": [
-            {
-              "title": "Morgan Stanley’s 8 Best Networking & Optical Communications Stocks to Buy for 2027",
-              "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-8-best-networking-040254483.html",
-              "publisher": "Insider Monkey",
-              "ts": "2026-11-27T04:02:54Z",
-              "summary": "Morgan Stanley點名LITE為2027年最佳光通訊股之一，機構背書明確",
-              "sentiment": "+"
-            },
-            {
-              "title": "Lumentum Sinks 14% in a Week as AI Stocks Slide, but Its CEO Says “We Haven’t Seen Any Slowdown” - TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRWtfZ25jZ3NIMmZvbzBSZk1aNE00akVhc1BmVWtRbTdidjAwSWtMQzl2U09WVGJManRpSFZyeWFHM1ljMkgwMXJTUHBVN0RIZnpSVVBydkFNSk1TTjZSYjZzVFhteDB6dkNZMmQ4MHRhaVpiZE1lTFlMUUE2VmhrSnFKX2pZeGM5SEprZzBVX3JFV3dKNy1GNExjZWRaTm5ORG9ITW90eDVQRzJhT1RjSlNyLU1VM1hPMGFUN0hEVE1Zb2pWUUpUQ1N3?oc=5",
-              "publisher": "TIKR.com",
-              "ts": "2026-11-26T11:26:15Z",
-              "summary": "LITE過去一週跌14%，但CEO表示「完全沒有看到需求放緩」",
-              "sentiment": "0"
-            },
-            {
-              "title": "Lumentum Has Lost 42% Since October 28 Despite Its Best Quarter Ever. Marvell’s Stock Is Why - TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR1ZKVEY1X0tpS2JSZy1jYVNzMTlKUVBpZnpsZno0SWwzSEVfV0Q1Y3czSVpDc3c1NVlya09Kbjc2bGhUQmV5eHpncjRuSHVwSUt6R2VaU0pWRWp5TTE1RTA0V1RLUmlhNmlIVTF3Z3ZoRk9NSURxbjhydk5DeWVDXzJ0c0U2RzJicWI2MUdNT2h4QWJNQktPQzh2d1kzdEVkcWdWQUt0M3Z0d080X0R6NHpvaVppZw?oc=5",
-              "publisher": "TIKR.com",
-              "ts": "2026-11-26T06:28:16Z",
-              "summary": "LITE從10月28日高點跌42%，儘管剛公布史上最佳季度財報",
-              "sentiment": "-"
-            }
-          ],
-          "theme_summary": "LITE獲Morgan Stanley列入2027年最佳光通訊股，CEO更公開表示需求無放緩跡象；然而股價從歷史最佳財報後高點下跌逾42%，主因是大盤AI股情緒拖累。財報顯示營收年增136.5%、淨利率28.5%，基本面極為強健，當前股價與基本面嚴重背離，逢低布局吸引力高。",
-          "score": 1,
-          "linked_warnings_used": [
-            "營收年增 +136.5%，高速成長",
-            "淨利率 28.5%，年增 +27.7pt"
-          ]
-        },
-        "META": {
-          "headlines": [
-            {
-              "title": "Japan’s Jera in talks with Anthropic, Meta, Amazon on data centers- Nikkei - Investing.com",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOWhuWngtN2Q2WTFwODNWcVNwblpFMlNveFFZUWhrRnZFYUYtVGFpOVFOYmZfNmY0QVUyUTdtSVlZbHo4Q2NST0FiczFFR2JBX2lCUVBHYWZ2aHVOSEk0czRPOGlJUldTYWQ2cEJjc204eEk5UWdwMmZBNUZ1aU4zZk5feF9vUGptTGlwa0EzaVVBd3htbVpDNHo3QXEyMkgtN0FuSkpyMjVBb0xRa1FvSUw1dFVCbFIzajk1NFdQQWN0SFNadVlfNktSQkc?oc=5",
-              "publisher": "Investing.com",
-              "ts": "2026-11-27T04:32:52Z",
-              "summary": "日本JERA正與Anthropic、Meta洽談在電廠附近建設數據中心，擴大AI基礎設施布局",
-              "sentiment": "+"
-            },
-            {
-              "title": "Amazon, Meta Resume Talks on AI Shopping Agent Muse Two Months After Blocking It; Ads and Search Are the Sticking Points - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aYU5RU0hoeG0tSEp6azRXT2M0d2NhVjdZTTdWb1lTVDNwMXZ4VV9kdVZ1MFpPaGRKNWJZa2xqbTJsa1YyaE1rQ0k1RWtabV9lT2FtTUVyTU1SUzJ6R1VXUFM1UHItbmJkdWg5aGRYNU9zQTZvUnc?oc=5",
-              "publisher": "BigGo Finance",
-              "ts": "2026-11-26T23:25:00Z",
-              "summary": "Amazon與Meta重啟AI購物代理Muse合作談判，廣告與搜尋分潤是核心爭議點",
-              "sentiment": "+"
-            },
-            {
-              "title": "Dutch Court to Rule on Bid to Ban Sales of Meta's AI Glasses Over Secret-Recording Risk - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EU0lqVjBBbDBkMXl2dTZ4ZWxyVmhyR1JHeFhfTVUxWm9OQmdSRjhXbnh2elZHWlFLdTFESUE0ZGlvN25yNm9mcVZLLUFtRkxtY0Q1WWM2VTk0X1AxOVFGNHAwdllqUG1CYUdQN1RibmRuWFFRdkE?oc=5",
-              "publisher": "BigGo Finance",
-              "ts": "2026-11-27T00:55:00Z",
-              "summary": "荷蘭法院即將裁決是否禁售Meta AI眼鏡，隱私錄音風險引發監管疑慮",
-              "sentiment": "-"
-            },
-            {
-              "title": "Why is Meta's Project Gryffindor facing backlash? | Explained - The Hindu",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdWJEN0NCNnpla0tnTVhoMktjd0Z0SWx0RWR5UTBBd1FYM2tsREgyRlZPWXdCc01IQkpZMDdCbFpaQnlsUU5RbGRVb21ReGI5YjFYeWdqZmZtamhLVTc1cjZHUThtdk1DZGFXbHVST0pYV2RiTkw5aHVRRDBfZU90NWw3SEQ4Q0JuZ2dVbHR2UzVHNzJSLWZ1MEoxZzhNQmR0UFV2NWFEWXpSNEk1Nm14ZHBFSkxHb1lJSnI3WkJsVdIBxgFBVV95cUxNM2lLZmxkVzNFUjUwWDRiXzdfR29BM1pXWEhkTFZoMlpSenZBczNwb2R0SzhrZ2dub3MxXzB1cDFhMnd2T0MzUi1nOU0wRFdLYWNjZy14a0pIU0hZblpHQzc0cnVHdmxyX0lYQXFueWdLVmJqZmJWZDNkZ1g4QlNPYnBMWWNhYU00RURTTy1PQmRNbmlHNjZLa2U0STZMZFg3MmF4eE0tR0lkZkxDOXk3ZDBpOXp5dUJrM05TYnc0eTMxUko2QWc?oc=5",
-              "publisher": "The Hindu",
-              "ts": "2026-11-27T03:37:44Z",
-              "summary": "Meta的Project Gryffindor計畫遭遇員工反彈，內部爭議升溫",
-              "sentiment": "-"
-            }
-          ],
-          "theme_summary": "META本期正面消息集中在AI基礎設施擴張（JERA數據中心洽談）及Muse購物代理與Amazon重啟合作；負面面向則包括荷蘭法院對AI眼鏡的禁售審查及內部Project Gryffindor爭議。整體而言正負相抵，財報顯示營收年增26.1%但營益率年減20pt，費用控制是中期隱憂。",
-          "score": 0,
-          "linked_warnings_used": [
-            "營益率年減 -20.0pt，營運費用控制需注意"
-          ]
-        },
-        "GOOGL": {
-          "headlines": [
-            {
-              "title": "Alphabet Stocks Slip 2.13% as Credit Swaps Hit Record Amid $9.1 Billion Cash Burn",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-slip-2-13-182601811.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T18:26:01Z",
-              "summary": "Alphabet信用違約互換達歷史新高，同期現金消耗達91億美元，市場信心降低",
-              "sentiment": "-"
-            },
-            {
-              "title": "Shareholders Sue Alphabet (GOOGL) Over Gemini Chatbot Claims - TipRanks",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMzBxSXR3M2I5ZExRU2tiUVFFcWRrUVRYWTlRZkNTa3cteHdmYmt6bmVzM0N4cnJ3XzZEODhlSkJDRzVpb3NFSUFWVnk5ZUt4RkdoQ0ZlamI2bjBQZzFFNTNVMkhDcVNsTFpEbkpYTHN5aFF4UFY4VWFGeVVZSHBXVEo3NUdzejBoaHNocjRUMW54dw?oc=5",
-              "publisher": "TipRanks",
-              "ts": "2026-11-26T13:59:16Z",
-              "summary": "股東對Alphabet提起訴訟，指控Gemini聊天機器人相關聲明誤導投資者",
-              "sentiment": "-"
-            },
-            {
-              "title": "Jim Lebenthal Says This Is “a Correction, Not Something Worse.” Why He’s Buying More Alphabet",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/jim-lebenthal-says-correction-not-220755815.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T22:07:55Z",
-              "summary": "CNBC分析師Lebenthal認為此為「修正而非更嚴重問題」，持續加碼Alphabet",
-              "sentiment": "+"
-            },
-            {
-              "title": "Alphabet (GOOGL) Faces New Pressure From Trump's Overseas AI Data Center Tax Plan - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ184S0dqSEVVTkVOQkhRU1ZWS0xxajJLeXpYNGR5cXBreWxqbUlOTmhJYXJ4NzRjcG5ROXVDZi1CY1lncTBabjREVlBkLXZpRndoZ1VGZGxmNW1JZWxpT2Y1QXd0TFpFTGQ3Y0RnOXFCM3UxR3pKSGdJNTcwRHY0bU9seHE4SjlxSl8zUXFmMS0taDRzQzc5RTZhemprRVF1Y3BiZ1M4bXp4bnZlcHpNMWlPVkNFMUlYTmtkRVNjZ0ZUb1nSAcgBQVVfeXFMTXFOUHEzSmVUd3ZzRFdUX2x5MHRxRWVqcXlJZmRPUjNBRGFUYUZHZ2EwQmJ2OW9UeDNUTVlic1JDVnRSN2hkRmFpeWJMOG1DSTRBTWc2S19xbHVqQS1HUXQ0XzZzX3RTZVZrUlFNbUN3YzloZ09NeGdTemkyYjNqNHYwSTNfSkg3V1ZiaEpkNjlsdy1YZXFPTGdpWVktUFZZREpzNWpUelpUQkRmVGd6bXU1cFVDOU1xTUxGbUgwVHdkcUNidDN6SnY?oc=5",
-              "publisher": "Simply Wall St",
-              "ts": "2026-11-26T20:08:33Z",
-              "summary": "川普海外AI數據中心稅收計畫對Alphabet構成新壓力",
-              "sentiment": "-"
-            }
-          ],
-          "theme_summary": "GOOGL面臨多重壓力：信用違約互換創歷史新高、股東訴訟Gemini誤導聲明、川普海外數據中心稅收計畫衝擊，股價年內已跌15%。財報顯示淨利率20.7%較去年年減13.4pt，盈利品質下滑。部分看多分析師認為超跌，但短期法律與政策風險難以快速消除。",
-          "score": -1,
-          "linked_warnings_used": [
-            "淨利率 20.7%，年減 -13.4pt"
-          ]
-        },
-        "ORCL": {
-          "headlines": [
-            {
-              "title": "Oracle Stock Dipped Under $100 as Banks Try to Unload Its Data-Center Loans",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-dipped-under-100-162722293.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T16:27:22Z",
-              "summary": "ORCL股價跌破100美元，銀行嘗試折價出售其數據中心貸款，市場恐慌蔓延",
-              "sentiment": "-"
-            },
-            {
-              "title": "Oracle Stocks Sink 5.13% to 52-Week Low as Default Swaps Hit Record",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-sink-5-13-171842760.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T17:18:42Z",
-              "summary": "ORCL跌至52週新低，信用違約互換創紀錄，AI重度債務模式受到質疑",
-              "sentiment": "-"
-            },
-            {
-              "title": "Oracle Is Down 47% in 2026. Is There Really a “Reasonable Chance Oracle Goes Bankrupt”?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-down-47-2026-really-135019398.html",
-              "publisher": "TIKR",
-              "ts": "2026-11-26T13:50:19Z",
-              "summary": "TIKR報導有觀點認為ORCL存在破產風險，但多數分析師認為言過其實",
-              "sentiment": "-"
-            },
-            {
-              "title": "How Will Oracle's Heavy AI Spending Shape the Stock's Cash Flow Trend? - The Globe and Mail",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLXktNldHVm5RWWlMVmRRcFpLaHR0SFp2Smhfa19ydjRjN2dMa2FhVHhVXzhpQ2xzd18tb0R4aXNBV0FxNmtqMkMyN2MzZkgzZ3I1YkFBVG1VdTFIclluMFVlM1FCZlU5eVNacnlmT0ppcFdVc1ZDbklZU1h2SlJvVE9MNlZhMXZWaTJVR3p5c3ZoeHduTVdVOHR6VzN0TWpiUk9yUjNQZHBDMm4yTlM4VzdTZkNMOXMyRFUwTnVhSFpxMUJCVld1UGl0dy1GcHkyUTZCWEhvMC1sXzdhUmp1OE5mX0hsamptTy1tOQ?oc=5",
-              "publisher": "The Globe and Mail",
-              "ts": "2026-11-27T04:15:42Z",
-              "summary": "分析師探討ORCL大幅AI資本支出對未來現金流的影響，不確定性高",
-              "sentiment": "0"
-            }
-          ],
-          "theme_summary": "ORCL處於年內最嚴峻處境：股價跌破100美元創52週低點，銀行試圖折價出售其數據中心貸款，信用違約互換創歷史新高，市場開始討論財務風險。財報顯示毛利率年減7.3pt，AI資本支出重壓現金流，短期評級維持偏空。",
-          "score": -2,
-          "linked_warnings_used": [
-            "毛利率年減 -7.3pt，留意成本壓力",
-            "營業現金流年增超過 30%，現金品質佳"
-          ]
-        },
-        "PLTR": {
-          "headlines": [
-            {
-              "title": "Palantir Stocks Rise 1.5% After Peter Thiel Discloses a $122 Million Share Purchase",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stocks-rise-1-5-183642789.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T18:36:42Z",
-              "summary": "Peter Thiel披露購入1.22億美元PLTR股票，股價上漲1.5%，內部人信心強烈",
-              "sentiment": "+"
-            },
-            {
-              "title": "Polish defence ministry to sign agreement with Palantir on Friday - Reuters",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVYxMVNENzdjcUtUSWdqcXBwVzVhNDNhRkRrdy1PbVZuWG1YYld1Z1dETUtqX01icTZkN1JBaUhDMmpRNE52T09tM0ZLSFFWal9XTnhwdGZId2xOSUhuZVdZVjdVQzNldlZrWEVRYnIyeGlXRVRjU1lmQmFyaDQyY2t3Zk12dzF5VmtQb3pnZjF3NlI5YkJkNml5cDB6R3M0aVBIdVZpVkhfdw?oc=5",
-              "publisher": "Reuters",
-              "ts": "2026-11-26T15:53:48Z",
-              "summary": "波蘭國防部將於週五簽署與Palantir合作協議，政府合約再下一城",
-              "sentiment": "+"
-            },
-            {
-              "title": "Palantir Closed 212 Deals Worth at Least $1 Million. Here’s What That Means for Its Growth",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-closed-212-deals-worth-160327379.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T16:03:27Z",
-              "summary": "PLTR閉合212筆百萬美元以上合約，AI商業化規模持續擴大",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "PLTR本期多重利多共振：聯合創辦人Peter Thiel買入1.22億美元股票、波蘭國防合約即將簽署、212筆百萬美元以上合約佐證商業化加速。財報顯示營收年增95.9%、淨利率48.8%，現金流強勁；儘管大盤AI股承壓，PLTR個股基本面與內部人動作均展現防禦性。",
-          "score": 2,
-          "linked_warnings_used": [
-            "營收年增 +95.9%，高速成長",
-            "淨利率 48.8%，年增 +8.5pt"
-          ]
-        },
-        "TSLA": {
-          "headlines": [
-            {
-              "title": "Tesla Stocks Slip 1.18% as EU Delays Self-Driving Vote to December 15",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-18-190357031.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T19:03:57Z",
-              "summary": "EU將特斯拉自動駕駛審批投票延至12月15日，歐洲FSD擴展進程再度延誤",
-              "sentiment": "-"
-            },
-            {
-              "title": "‘How Can TSLA Compete With Waymo?’ Gary Black Questions Tesla’s Robotaxi Strategy, Predicts Waymo Will Lead in Miles and Trips",
-              "url": "https://finance.yahoo.com/technology/articles/tsla-compete-waymo-gary-black-013007370.html",
-              "publisher": "Benzinga",
-              "ts": "2026-11-27T01:30:07Z",
-              "summary": "分析師Gary Black質疑TSLA能否與Waymo競爭，預測Waymo將主導里程與行程數",
-              "sentiment": "-"
-            },
-            {
-              "title": "What Could Tesla (TSLA) Merger Talks Mean For Its Stock?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/could-tesla-tsla-merger-talks-013007632.html",
-              "publisher": "Simply Wall St.",
-              "ts": "2026-11-27T01:30:07Z",
-              "summary": "市場討論Tesla潛在合並傳言對股價的意涵，但細節不明",
-              "sentiment": "0"
-            },
-            {
-              "title": "Key facts: Tesla-SpaceX merger talks; €3B Grünheide plan; EU review delayed - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmw1Q2ljZkI2ZFFydHUtZjBvZkVMeHBoOHNaOGQ4ZXJRSVVCaEdvX25iS3VsTWFXX0syLUNwZWtlQm5icDBzX2V4bFhJaUZvMXBaUzQ0YUZidjA2Tmh5al9WcHVJZTZNRHhjTmtpRDBINDJKUE52bVlhVkktM2w5RkFwYU5Rb1NDZHpTU1N6Ukw2NVRMZElsSzd1SUpiX2tNYVI3SmlRTzhEVlF0N2d2OF9hOGlIQ05nYUtkMzVHVDVPdTNFaExoT2tWYlBJQQ?oc=5",
-              "publisher": "TradingView",
-              "ts": "2026-11-26T08:00:00Z",
-              "summary": "Tesla-SpaceX合并傳言、德國廠30億歐元擴廠計畫、EU自動駕駛審查延遲三大話題同步發酵",
-              "sentiment": "0"
-            }
-          ],
-          "theme_summary": "TSLA本期承受EU自動駕駛投票再度延期及Waymo競爭壓力；SpaceX合并傳言為多空雙向題材，市場反應不一。財報顯示營收年減0.2%、營益率年減4.1pt，基本面偏弱，自動駕駛商業化進度是決定未來估值的關鍵變數。",
-          "score": -1,
-          "linked_warnings_used": [
-            "營收年減 -0.2%，動能轉弱",
-            "營益率年減 -4.1pt，營運費用控制需注意"
-          ]
-        },
-        "ASTS": {
-          "headlines": [
-            {
-              "title": "SpaceX Cleared to Deploy One Million Satellites, but AST SpaceMobile Leads Space Stocks With Nearly 12% Gain - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54Zm9LSFYwT0xHU1J5VGNDTjFoVWwxUGlOaENGUVJES0lMU29ua1JJMG1YRHRzWDV6YkV6SG8wa2dkQ3RSU194aHVSd2c0YUdmamhVMEZINFVyUHlKOUlLT2YwWVRfMUpGRnQ2dU14ejlxUUlYemc?oc=5",
-              "publisher": "BigGo Finance",
-              "ts": "2026-11-26T18:16:00Z",
-              "summary": "SpaceX獲准部署百萬顆衛星，ASTS在太空股中領漲近12%",
-              "sentiment": "+"
-            },
-            {
-              "title": "AST SpaceMobile Is Still Down 64% in 2026. Can Insider Buying and a B. Riley Upgrade Get ASTS Stock Back to $40?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-still-down-64-150446530.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T15:04:46Z",
-              "summary": "ASTS年內仍跌64%，B. Riley升評加上內部人買進能否推回40美元受關注",
-              "sentiment": "+"
-            },
-            {
-              "title": "State Street Corp Sells 6,186,478 Shares of AST SpaceMobile, Inc. $ASTS - MarketBeat",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTVUMFJmbHVrQ3JybUFpOGdtemJMZ3k2cmdBNklka1c3VE9JUWYzZDhORF9VdG5DZ3d6MjlIUENTTEo1MVRxeld5NWtnUHlDUTlXREtqek1fRWxtU0x4QldWZ3dpb1ZzSEFyOTJpUjh2VnVfNDhRdS12SUVzQUtONGptNFVoN1FPYVREblpVWkJNRG45NjZmd3owU2pORFVWR1JiNHBYRzNKc1Y4blpkX05ybHlYZnU4emFOZHMwa1M3RFk4Znc?oc=5",
-              "publisher": "MarketBeat",
-              "ts": "2026-11-26T11:09:47Z",
-              "summary": "State Street出售逾618萬股ASTS，大型機構減持壓力浮現",
-              "sentiment": "-"
-            }
-          ],
-          "theme_summary": "ASTS本期受惠SpaceX百萬衛星部署許可帶動太空股情緒回升，B. Riley升評加上董事買進逾百萬美元，短線反彈動能明確。財報顯示營收年增187.1%，但毛利率年減22.4pt需關注成本壓力；State Street大規模減持是短線賣壓來源，整體維持謹慎偏多。",
-          "score": 1,
-          "linked_warnings_used": [
-            "毛利率年減 -22.4pt，留意成本壓力"
-          ]
-        },
-        "NBIS": {
-          "headlines": [
-            {
-              "title": "CoreWeave Has the Backlog Lead, Nebius Has the Leverage Edge: Who Wins the Next $100B?",
-              "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-backlog-lead-nebius-leverage-154523480.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T15:45:23Z",
-              "summary": "NBIS在槓桿效率上優於CoreWeave，分析師探討誰能贏得下一個千億AI算力市場",
-              "sentiment": "+"
-            },
-            {
-              "title": "Nebius (NBIS) Stock Could Be Undervalued As AI Sector Optimism Returns",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-nbis-stock-could-undervalued-200849495.html",
-              "publisher": "Simply Wall St.",
-              "ts": "2026-11-26T20:08:49Z",
-              "summary": "分析師認為NBIS在AI板塊情緒回升時可能被低估，具上行空間",
-              "sentiment": "+"
-            },
-            {
-              "title": "CRWV Stock and NBIS Test the Last Support on Neocloud Debt, HPE Margin Risks for Nebius and Coreweave - FXLeaders",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSWdLUGVBcml6SmtkQWRXSWJUZEU0azRUcEtFSGZta25SZGhBNkY3YVlYRDhjMHdTQUZhZEdDellpTGZmYWJQZTBvTFl5eFZ5ZzZ4TlpuY0hyQVhNUEMxUFZUUEdEZlNMLV8wdjBwdTducjN3WUN2MVlzcmFvYklUSFFoVGt5ZUlTN2Q3YlBlLTFmRTdlZFEydjBfNC1nMUN0TVRtdmtfN2ZVZ2pUaDlzakZ3NnRTbGFFN2xvOC1YbG5IUmNYMFYyS2UzT0FaMDlDZUNOWUk1LVY1UVk?oc=5",
-              "publisher": "FXLeaders",
-              "ts": "2026-11-26T09:46:35Z",
-              "summary": "NBIS與CoreWeave同測最後支撐位，Neocloud債務風險持續被關注",
-              "sentiment": "-"
-            },
-            {
-              "title": "Nebius' CapEx Was Misread, So I'm Buying (NASDAQ:NBIS) - Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN1R1aHdHVWJsb1lPOU1FSFJBZ3dWOWp5U3hvanotU2dVOFJRMld6YWUwbzB3OFZBOXc3SDdvWm1YWXFnUFRGNWNQNExOQ2dneTE1TkczeHBPbHJNNUtmMWV4T0E3MkM3MENnbk9FQ3l3Tk5Nd2FYQjB1X191OVROejgwdFQ?oc=5",
-              "publisher": "Seeking Alpha",
-              "ts": "2026-11-26T04:57:02Z",
-              "summary": "Seeking Alpha認為市場誤讀NBIS資本支出，據此加碼",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "NBIS本期討論度高，多家機構認為相較CoreWeave具備更優的槓桿效率，且資本支出被市場誤讀形成買點。財報顯示營收年增571.3%，仍虧損但改善幅度顯著；Neocloud行業債務疑慮為行業性壓力，但NBIS個股面向分析師態度偏多。",
-          "score": 1,
-          "linked_warnings_used": [
-            "營收年增 +571.3%，高速成長",
-            "營益率年增 +94.3pt，營運槓桿發揮"
-          ]
-        },
-        "005930.KS": {
-          "headlines": [
-            {
-              "title": "Samsung, SK Hynix adopt China’s YMTC memory technology, Nikkei reports",
-              "url": "https://finance.yahoo.com/technology/articles/samsung-sk-hynix-adopt-china-004553544.html",
-              "publisher": "Investing.com",
-              "ts": "2026-11-27T00:45:53Z",
-              "summary": "日經報導三星與SK海力士採用中國YMTC技術，地緣政治風險升溫",
-              "sentiment": "-"
-            },
-            {
-              "title": "Samsung Electronics Stocks Rise as Early 3.2% Rebound Fades in Seoul",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-early-190702339.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T19:07:02Z",
-              "summary": "三星股價早盤反彈3.2%後漲幅縮減，市場情緒仍不穩定",
-              "sentiment": "0"
-            },
-            {
-              "title": "Micron May Now Face a Threat From Two Chinese Rivals but Shouldn’t Sweat It",
-              "url": "https://www.barrons.com/articles/micron-stock-memory-threat-china-ddf1a907?siteid=yhoof2&yptr=yahoo",
-              "publisher": "Barrons.com",
-              "ts": "2026-11-26T13:01:00Z",
-              "summary": "分析師認為中國記憶體廠對三星的威脅暫時可控，不必過度擔憂",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "三星本期受YMTC技術採用傳言拖累，引發外界對技術移轉與地緣政治的疑慮；但分析師認為中國競爭威脅短期可控。台股單日大跌4.8%的晶片拋售潮亦波及韓國市場，財報顯示營收年增126.9%、基本面強勁，但情緒面仍受壓。",
-          "score": -1,
-          "linked_warnings_used": [
-            "營收年增 +126.9%，高速成長"
-          ]
-        },
-        "000660.KS": {
-          "headlines": [
-            {
-              "title": "Samsung, SK Hynix adopt China’s YMTC memory technology, Nikkei reports",
-              "url": "https://finance.yahoo.com/technology/articles/samsung-sk-hynix-adopt-china-004553544.html",
-              "publisher": "Investing.com",
-              "ts": "2026-11-27T00:45:53Z",
-              "summary": "日經報導SK海力士也採用YMTC技術，市場憂慮技術外流與監管風險",
-              "sentiment": "-"
-            },
-            {
-              "title": "SK hynix Stocks Rise 2.23% as Seoul Chip Rebound Fades From a 5.7% Gain",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-2-191120627.html",
-              "publisher": "GuruFocus.com",
-              "ts": "2026-11-26T19:11:20Z",
-              "summary": "SK海力士盤中一度反彈5.7%，最終漲幅縮至2.23%，行情不穩",
-              "sentiment": "0"
-            },
-            {
-              "title": "SK Hynix Just Revealed the Next Generation of DRAM. Can It Beat Micron in the Next Memory Supercycle?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-just-revealed-next-164425613.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T16:44:25Z",
-              "summary": "SK海力士揭示次世代DRAM，分析師探討能否在記憶體超級週期勝過MU",
-              "sentiment": "+"
-            },
-            {
-              "title": "SK hynix Just Hit a New 52-Week Low After Sinking 9% in a Week. Is the Selling Overdone?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-just-hit-52-091411871.html",
-              "publisher": "TIKR",
-              "ts": "2026-11-26T09:14:11Z",
-              "summary": "SK海力士創52週新低後一週跌9%，市場討論賣壓是否過度",
-              "sentiment": "-"
-            }
-          ],
-          "theme_summary": "SK海力士同時面臨YMTC技術採用傳言（監管風險）及52週新低後的技術面賣壓，本週跌幅達9%，市場情緒偏空。正面訊號包括次世代DRAM技術發表及「超賣」論點；財報顯示營收年增327.9%，現金流強勁，建議待情緒穩定後觀察反彈。",
-          "score": -1,
-          "linked_warnings_used": [
-            "淨利率 37.8%，年減 -13.7pt"
-          ]
-        },
-        "BTC-USD": {
-          "headlines": [
-            {
-              "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-              "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-above-60k-death-181529981.html",
-              "publisher": "decrypt",
-              "ts": "2026-11-26T18:15:29Z",
-              "summary": "BTC在感恩節期間守住6萬美元，但死亡交叉技術形態令回升蒙上陰影",
-              "sentiment": "-"
-            },
-            {
-              "title": "Bitcoin Price Rebounds Above $60K, but 150K BTC Whale Sell-Off Keeps Recovery at Risk - Coinpedia",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXEtSTd2RUJlMXNfZTdpLVJBUFZMbXE4SHc2ei1YYjI5MHNBWC1jRHBaSmJVN2hVM185VHV6Zm50WE51aWlvUnJraHRmRGVLdEhva3hmQUt2bG9Dd2ozMjhDSElEU1JZbW1yR2VjV2pocGtCRE1WYXBIUUVzZHY4Q3VPblJELUhITXJBdFdOdmM2QV9KV1N1dVNEdGVqbmg3YVlmcDBxdHJiNnJ1NFFlS1d5YW5UaWVTZlJBU0JR0gHDAUFVX3lxTE1OY0pPV2lZS21IcHJOaDFqRnBBajZLeWI2eU1JbnRvVnVWTUk2akx3XzFMa0NIUGZvMl8yT1FMSEVkbGdsZHJ5NW9lLWlRNEw1akZtYk1nejZ2R1dNeXJmOVJvZHNGemJzalBTUDl2MGEtbzZNSEs2X0FaYmdONkw2R2dQdDd4MnFxSFdOU1hieGlDVk5LRnVCZHBLX0tySGl2ZFBCT2swdG9aNkpXdnQ0eFFDbDRyQVlISkMyeVFUYllaaw?oc=5",
-              "publisher": "Coinpedia",
-              "ts": "2026-11-26T17:30:02Z",
-              "summary": "BTC反彈至6萬美元上方，但15萬枚大鯨魚持續拋售讓復甦充滿不確定性",
-              "sentiment": "-"
-            },
-            {
-              "title": "A 30% Bitcoin crash hasn't shaken this asset manager's $1.6 million call",
-              "url": "https://finance.yahoo.com/markets/crypto/articles/30-bitcoin-crash-hasnt-shaken-220000017.html",
-              "publisher": "TheStreet",
-              "ts": "2026-11-26T22:00:00Z",
-              "summary": "某資產管理公司堅持160萬美元BTC目標，30%回調未動搖信念",
-              "sentiment": "+"
-            },
-            {
-              "title": "Galaxy Research Warns Bitcoin Could Fall to $28,200 if June Low Breaks",
-              "url": "https://finance.yahoo.com/markets/crypto/articles/galaxy-research-warns-bitcoin-could-163700724.html",
-              "publisher": "CryptoProwl",
-              "ts": "2026-11-26T16:37:00Z",
-              "summary": "Galaxy Research警告若跌破6月低點58525美元，BTC可能下探28200美元",
-              "sentiment": "-"
-            }
-          ],
-          "theme_summary": "BTC在感恩節假日流動性薄的情況下守住6萬美元，但死亡交叉技術形態、大鯨魚持續拋售15萬枚及Galaxy Research下行目標28200美元的警告令市場擔憂。部分長期多頭堅守高目標價，但短期需求指標降至歷史低點，逢反彈賣壓仍重，短線偏空。",
-          "score": -1,
-          "linked_warnings_used": []
-        },
-        "ETH": {
-          "headlines": [
-            {
-              "title": "Ether (ETH) price dips below $1,700 on Binance, hitting $1,699 on Nov 26 - Pluang",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlpocGhGYzd6NU83dkZHcUk3UmlQblVTLVBMQllWaTJNTk40Qkd4NUdqdEM5UXRBUFpEcFhSaFJpajI1UmlLbmtId2Vxa1Bkam8xWVNwUTRxSnY2SkpCc01VWFMxN2RJTEJrVnlhZHNZdFF1LTVjSTFNNTlhbThMWEVtWWo1WTQ0UFE?oc=5",
-              "publisher": "Pluang",
-              "ts": "2026-11-26T19:06:36Z",
-              "summary": "ETH跌破1700美元，Binance報價最低觸及1699美元",
-              "sentiment": "-"
-            },
-            {
-              "title": "Dormant Ethereum ICO Wallet Offloads $53 Million in ETH to Binance, Bybit as Price Sits Near $1,700 - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uOFNpSTNRb1Z2RDdlM2RrbnFHRHhhcS1wYTBXbWlLcGxUUFpJSWpnZGdPUm5TVXJkQWJPZUFRbE8zQ3FOY0NrUHhNZ1NuN29QQ2d6VndsbUFoVlRhQ0JaZUVxSjdka1lfZFRYZUhMRm55XzJPLVE?oc=5",
-              "publisher": "BigGo Finance",
-              "ts": "2026-11-26T12:25:00Z",
-              "summary": "ICO時代鯨魚將5300萬美元ETH轉入Binance和Bybit，拋售壓力浮現",
-              "sentiment": "-"
-            },
-            {
-              "title": "Ethereum Price Forecast: Ethlabs recommends proceeding with Glamsterdam - FXStreet",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0h6Q21IdDJGanY4OFZBUkNGMFlFR25qUHZjMG1HYmczWFYwRUhLNUR0VHhja2tBU3dfUmEzS0ZhYThVUnJqRklFT2lwNUF3WWtRMFp3VndiMWlYZ2ZPR3pMYkl0TjFaN0ZFdzFyY1huYmVjcWpOdUI5X19yU0hWM3BUeFFYSzNVMnU4ODBNRElKTG9iRnU5Q1JjaFFmWEZNazBkcl9mUUNSNmFyellocU55OVFvUnNsSzhTbGJKdUxLaFpoYTd2UFV3?oc=5",
-              "publisher": "FXStreet",
-              "ts": "2026-11-27T03:01:15Z",
-              "summary": "Ethlabs建議推進Glamsterdam升級，技術路線圖持續推進",
-              "sentiment": "+"
-            },
-            {
-              "title": "Ethereum Price Forecast — ETH-USD ($1,672) $1,900 Upside Target on Record 36.5% Staking - TradingNEWS",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWVU2ejh6b0RzT3cyMVkxUC1zV1dBLUlKbFlzMDRVSGlOY2ZveEpZTFltQzdpcnlpTElYZjM5d0N0ZUVSemR2X1BlV0tKQ0NUdG5nM180T2VhdFN1YjV6OFNUYkJlY3puRXJGdzctdEd3WHQ1RzM2WWhoZHlkN21ocC1BaHBvVDduZlIyV2t4WnVTZGl2SjFZdXdNZFBDN000YmppWGRwalpJSnZlNUJFekkydXJ0LXQzMTZxbjBfeXFSejFW?oc=5",
-              "publisher": "TradingNEWS",
-              "ts": "2026-11-26T17:42:09Z",
-              "summary": "ETH質押率達36.5%歷史新高，分析師看目標1900美元",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "ETH跌破1700美元，ICO時代鯨魚大量拋售加劇下行壓力；正面訊號為質押率達36.5%歷史新高及Glamsterdam技術升級持續推進。整體看短線賣壓仍重，需守住關鍵支撐後才能重新評估反彈動能。",
-          "score": -1,
-          "linked_warnings_used": []
-        },
-        "MSTR": {
-          "headlines": [
-            {
-              "title": "Why Strategy Can Rebound to $175 in 2027 Even If Bitcoin Stays Below Peak",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/why-strategy-rebound-175-2027-174554314.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T17:45:54Z",
-              "summary": "分析師指即使BTC維持在高峰以下，MSTR仍有機會在2027年反彈至175美元",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "MSTR跟隨BTC價格承壓，但分析師提出MSTR的結構性優勢（槓桿BTC敞口）可能使其在BTC未創高情況下依然有反彈空間。財報顯示淨利率達15573%但營收微降2.5%，核心價值繫於BTC表現。",
-          "score": -1,
-          "linked_warnings_used": [
-            "營收年減 -2.5%，動能轉弱"
-          ]
-        },
-        "COIN": {
-          "headlines": [],
-          "theme_summary": "當日無重要個股新聞，但加密市場整體承壓（BTC守6萬美元、ETH跌破1700美元）對COIN交易量構成壓力。財報顯示營收年減35%、毛利率年減7.3pt，基本面偏弱，幣市疲軟將進一步抑制平台交易量。",
-          "score": -1,
-          "linked_warnings_used": [
-            "營收年減 -35.0%，需留意需求疲軟",
-            "毛利率年減 -7.3pt，留意成本壓力"
-          ]
-        },
-        "KTOS": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增35.7%、現金流佳，防務訂單需求穩健，持續關注政府預算動態。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "ONDS": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增1558.6%，但毛利率年減4pt需關注成本結構，仍處虧損改善階段。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "BMNR": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增4801.7%，但淨利率異常數值反映會計特殊項目，需個別深入分析。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "CRCL": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增16.9%、毛利率提升16pt，穩健成長中。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "SLV": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞，白銀價格跟隨大宗商品市場整體走勢，無重大催化劑。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "EWY": {
-          "headlines": [],
-          "theme_summary": "當日無EWY個股新聞，但韓國股市受台股晶片拋售潮波及，三星與SK海力士承壓，EWY整體偏空。",
-          "score": -1,
-          "linked_warnings_used": []
-        },
-        "SPCX": {
-          "headlines": [
-            {
-              "title": "SpaceX Just Slid 11% in a Week. Can Elon Musk’s FCC Win for 1 Million Satellites Get SPCX Stock Back Above Its $135 IPO Price?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-just-slid-11-week-150835110.html",
-              "publisher": "24/7 Wall St.",
-              "ts": "2026-11-26T15:08:35Z",
-              "summary": "SpaceX獲FCC許可部署百萬顆衛星，SPCX股價關注是否能重回135美元IPO價",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "SpaceX獲得FCC百萬衛星部署許可，對SPCX為重大正面催化劑；但報導同時指出SpaceX一週內下跌11%，能否重回IPO價仍待觀察。財報顯示SPCX營收年增161.4%，基本面支撐良好。",
-          "score": 1,
-          "linked_warnings_used": [
-            "營收年增 +161.4%，高速成長"
-          ]
-        },
-        "SMR": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年減96.6%、虧損大幅擴大，需密切關注訂單與政策進展作為轉捩點。",
-          "score": 0,
-          "linked_warnings_used": [
-            "營收年減 -96.6%，需留意需求疲軟"
-          ]
-        },
-        "GLW": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增18.4%、現金流強勁，光纖需求受AI數據中心建設支撐，基本面穩健。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "CIEN": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增37%、淨利率15.9%，網絡設備需求受AI基建升級帶動，持續觀察。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "AAPL": {
-          "headlines": [
-            {
-              "title": "Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock.",
-              "url": "https://finance.yahoo.com/technology/ai/articles/apple-enters-ai-agent-race-193003515.html",
-              "publisher": "Barchart",
-              "ts": "2026-11-26T19:30:03Z",
-              "summary": "蘋果正式進入AI代理競賽，挑戰OpenAI、Anthropic與Meta，對AAPL股票意涵受關注",
-              "sentiment": "+"
-            }
-          ],
-          "theme_summary": "AAPL進入AI代理市場，與OpenAI、Anthropic、Meta正面交鋒，彰顯平台生態競爭力。財報顯示營收年增11.7%，成長溫和但穩定；AI代理產品進展是未來估值的關鍵觸媒。",
-          "score": 1,
-          "linked_warnings_used": []
-        },
-        "CRWD": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增25.8%、現金流強勁，網路安全需求持續，基本面無虞。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "NET": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增39.2%但仍虧損，毛利率年減2.8pt，成長中的成本壓力需持續關注。",
-          "score": 0,
-          "linked_warnings_used": [
-            "毛利率年減 -2.8pt，留意成本壓力"
-          ]
-        },
-        "MRVL": {
-          "headlines": [
-            {
-              "title": "Marvell Reports Tuesday. How Often Has It Dropped 10%?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-reports-tuesday-often-dropped-151526907.html",
-              "publisher": "Trefis",
-              "ts": "2026-11-26T15:15:26Z",
-              "summary": "分析師提醒MRVL財報常見大幅波動，歷史上有10%以上單日跌幅案例",
-              "sentiment": "-"
-            }
-          ],
-          "theme_summary": "MRVL財報在即，市場提醒歷史上財報後常見大幅波動。財報顯示營收年增36.5%、現金流強勁，AI客製晶片業務是核心成長驅動，財報後走勢將是近期最重要的催化劑。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "POET": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增243.8%，但仍深度虧損（淨利率-736.8%），屬高成長高風險標的，需持續追蹤商業化進展。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "DELL": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增57.7%、各項利潤指標均改善，AI伺服器訂單需求強勁，基本面正面。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "INTC": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增20.9%，現金流改善，但淨利率年減9.7pt，轉型期間獲利品質仍待提升。",
-          "score": 0,
-          "linked_warnings_used": [
-            "淨利率 20.1%，年減 -9.7pt"
-          ]
-        },
-        "ARM": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增27.1%，但淨利率年減12pt，AI端點授權收費模式仍在市場定價過程中。",
-          "score": 0,
-          "linked_warnings_used": [
-            "淨利率 9.0%，年減 -12.0pt"
-          ]
-        },
-        "QCOM": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年減8.4%、毛利率年減4.6pt，行動晶片需求疲軟為主要壓力來源，AI PC/手機滲透進度是觀察重點。",
-          "score": -1,
-          "linked_warnings_used": [
-            "營收年減 -8.4%，動能轉弱",
-            "毛利率年減 -4.6pt，留意成本壓力"
-          ]
-        },
-        "BE": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增138.1%、淨利率20.3%，燃料電池需求受AI數據中心電力需求帶動，但現金流由正轉負為短期隱憂。",
-          "score": 0,
-          "linked_warnings_used": [
-            "營業現金流由正轉負，現金生成能力惡化"
-          ]
-        },
-        "SHAZ": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增1859.7%，但淨利率-440.8%顯示仍在燒錢成長階段，屬高風險早期成長標的。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "2327.TW": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增49.7%、各項獲利指標改善，AI封裝需求持續，基本面正面，台股整體晶片拋售潮為短期干擾因素。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "2492.TW": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增44.7%、淨利率16.6%，PCB/連接器需求受AI伺服器建設帶動，基本面持續改善。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "2330.TW": {
-          "headlines": [],
-          "theme_summary": "當日無個別新聞（新聞以TSM/TSM US為主，見TSM條目）。台股單日大跌4.8%的晶片拋售潮構成短期壓力，財報基本面強勁，待情緒穩定後預期率先回升。",
-          "score": -1,
-          "linked_warnings_used": []
-        },
-        "8299.TWO": {
-          "headlines": [],
-          "theme_summary": "當日無重要新聞。財報顯示營收年增374.6%、淨利率35.5%，AI伺服器相關供應鏈需求旺盛，基本面優異。",
-          "score": 0,
-          "linked_warnings_used": []
-        },
-        "QQQ": {
-          "headlines": [],
-          "theme_summary": "當日無重要個別新聞。整體科技股受NVDA出口管制擴大、ORCL信用危機及加密幣下跌拖累，QQQ短線偏空，但感恩節後黑色星期五交易量薄，波動可能放大。",
-          "score": -1,
           "linked_warnings_used": []
         }
       }
